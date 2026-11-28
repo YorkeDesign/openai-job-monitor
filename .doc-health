@@ -1,6 +1,10 @@
 # .doc-health - template with every key explained: ~/.claude/templates/doc-health
-# Grace declared 2026-09-07 on rollout and re-dated 2026-09-13: eighteen repos shared one expiry,
-# which is a silent exemption for a day, not a grace. This reason names THIS repo's debt.
-# Pay it via /doc-health in the next working session here. Not an exemption.
-GRACE_UNTIL=2026-10-10
-GRACE_REASON="openai-job-monitor: README.md has not been reconciled against 93 commits of non-doc change (limit 20). Pay via /doc-health in the next working session here; re-dated 2026-09-13 from the shared 2026-10-07 cliff."
+# No grace. The 2026-09 grace (expired 2026-10-10) was paid on 2026-11-29 by
+# reconciling README against the code commits since 2026-06-10.
+#
+# job_data/ is written daily by the GitHub Action ("Update job database with
+# CV matching" commits by GitHub Action). It is scraped data, not a change to
+# what the project is or does, so it does not count toward README currency.
+# Without this, the bot alone exhausts the 20-commit limit in under three
+# weeks with nothing for a doc to reconcile. Defaults kept, job_data added.
+CODE_EXCLUDES=":!docs :!memory :!*.md :!*.txt :!.doc-health :!PROJECT.yml :!.harvestry :!job_data"

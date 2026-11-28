@@ -1,6 +1,6 @@
 # openai-job-monitor
 
-Daily GitHub Actions job that scrapes OpenAI careers, matches against profile.json, and emails a digest. CI regenerates `config.json` from Actions secrets at runtime - never commit a real `config.json` (see `.gitignore` and `config.example.json`).
+Daily GitHub Actions job that pulls OpenAI careers from the Ashby API, keeps San Francisco roles, tracks them in `job_data/`, and emails a digest. `job_matcher.py` (profile.json matching) exists but is not wired into `openai_job_monitor.py`; see README Status. CI regenerates `config.json` from Actions secrets at runtime - never commit a real `config.json` (see `.gitignore` and `config.example.json`).
 
 Commit autonomy: move-fast
 Harvest approval: gated
