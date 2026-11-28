@@ -5,12 +5,12 @@ A GitHub Actions job pulls OpenAI's open roles from the Ashby public job-board A
 
 ## Status (checked 2026-11-29)
 
-- **The daily run is broken.** Every scheduled run since 2026-11-06 has failed at `actions/setup-python`: `ubuntu-latest` is now Ubuntu 26.04, which has no Python 3.9 build. The last good data is from 2026-11-05 (569 active SF roles, 32 closed). Fixing it means pinning a supported Python (or the runner) in `.github/workflows/main.yml`.
+- **The daily run was broken from 2026-11-06 to 2026-11-28.** Every scheduled run failed at `actions/setup-python`: `ubuntu-latest` became Ubuntu 26.04, which has no Python 3.9 build, so `job_data/` has no snapshots for those days. Fixed on 2026-11-29 by pinning Python 3.13 in `.github/workflows/main.yml`.
 - **CV matching is not wired in.** `job_matcher.py` holds a keyword scorer and an optional Claude API scorer, but `openai_job_monitor.py` never imports it, so no role in `job_data/` carries a `match_analysis` and the dashboard's match-score sort has nothing to sort on. The workflow's `enable_cv_matching` and `profile_path` config keys are read by nothing.
 
 ## Tech Stack
 
-- **Language / runtime:** Python 3.9 in CI (stdlib + `requests`, `schedule`).
+- **Language / runtime:** Python 3.13 in CI (stdlib + `requests`, `schedule`).
 - **Data source:** OpenAI careers via the Ashby public job-board API (no key required), filtered on location text containing "san francisco", "sf" or "bay area" (primary or secondary location).
 - **Notifications:** Gmail SMTP for the digest email, with an optional CSV attachment; departments listed in `excluded_departments` are left out of the email.
 - **Frontend:** static `Index.html` dashboard served via GitHub Pages (custom domain via `CNAME`).
