@@ -4342,15 +4342,6 @@
           "additionalInformation": null,
           "components": [
             {
-              "id": "3603a337-507a-4417-a73c-26cd6530cbc5",
-              "summary": "Offers Equity",
-              "compensationType": "EquityCashValue",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": null,
-              "maxValue": null
-            },
-            {
               "id": "023112e7-dc7e-4360-af5a-ea7352f54bf6",
               "summary": "$216K \u2013 $310K",
               "compensationType": "Salary",
@@ -4358,24 +4349,33 @@
               "currencyCode": "USD",
               "minValue": 216000,
               "maxValue": 310000
+            },
+            {
+              "id": "3603a337-507a-4417-a73c-26cd6530cbc5",
+              "summary": "Offers Equity",
+              "compensationType": "EquityCashValue",
+              "interval": "1 YEAR",
+              "currencyCode": "USD",
+              "minValue": null,
+              "maxValue": null
             }
           ]
         }
       ],
       "summaryComponents": [
         {
-          "compensationType": "EquityCashValue",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": null,
-          "maxValue": null
-        },
-        {
           "compensationType": "Salary",
           "interval": "1 YEAR",
           "currencyCode": "USD",
           "minValue": 216000,
           "maxValue": 310000
+        },
+        {
+          "compensationType": "EquityCashValue",
+          "interval": "1 YEAR",
+          "currencyCode": "USD",
+          "minValue": null,
+          "maxValue": null
         }
       ]
     }
@@ -10832,15 +10832,6 @@
           "additionalInformation": null,
           "components": [
             {
-              "id": "495a37a9-a05a-4c6a-ad78-83e337e85b08",
-              "summary": "Offers Equity",
-              "compensationType": "EquityCashValue",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": null,
-              "maxValue": null
-            },
-            {
               "id": "a1025da8-a201-4a21-b580-60e52ab4eeef",
               "summary": "$200K",
               "compensationType": "Salary",
@@ -10848,24 +10839,33 @@
               "currencyCode": "USD",
               "minValue": 200000,
               "maxValue": 200000
+            },
+            {
+              "id": "495a37a9-a05a-4c6a-ad78-83e337e85b08",
+              "summary": "Offers Equity",
+              "compensationType": "EquityCashValue",
+              "interval": "1 YEAR",
+              "currencyCode": "USD",
+              "minValue": null,
+              "maxValue": null
             }
           ]
         }
       ],
       "summaryComponents": [
         {
-          "compensationType": "EquityCashValue",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": null,
-          "maxValue": null
-        },
-        {
           "compensationType": "Salary",
           "interval": "1 YEAR",
           "currencyCode": "USD",
           "minValue": 200000,
           "maxValue": 200000
+        },
+        {
+          "compensationType": "EquityCashValue",
+          "interval": "1 YEAR",
+          "currencyCode": "USD",
+          "minValue": null,
+          "maxValue": null
         }
       ]
     }
@@ -45507,15 +45507,6 @@
           "additionalInformation": null,
           "components": [
             {
-              "id": "00bdb141-a9dd-48c5-9c24-25850405bd29",
-              "summary": "$374K \u2013 $415K",
-              "compensationType": "Salary",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": 374000,
-              "maxValue": 415000
-            },
-            {
               "id": "fdc16e53-6ca6-4ce1-a015-ce7f4397d497",
               "summary": "Offers Equity",
               "compensationType": "EquityCashValue",
@@ -45523,24 +45514,33 @@
               "currencyCode": "USD",
               "minValue": null,
               "maxValue": null
+            },
+            {
+              "id": "00bdb141-a9dd-48c5-9c24-25850405bd29",
+              "summary": "$374K \u2013 $415K",
+              "compensationType": "Salary",
+              "interval": "1 YEAR",
+              "currencyCode": "USD",
+              "minValue": 374000,
+              "maxValue": 415000
             }
           ]
         }
       ],
       "summaryComponents": [
         {
-          "compensationType": "Salary",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": 374000,
-          "maxValue": 415000
-        },
-        {
           "compensationType": "EquityCashValue",
           "interval": "1 YEAR",
           "currencyCode": "USD",
           "minValue": null,
           "maxValue": null
+        },
+        {
+          "compensationType": "Salary",
+          "interval": "1 YEAR",
+          "currencyCode": "USD",
+          "minValue": 374000,
+          "maxValue": 415000
         }
       ]
     }
