@@ -4359,11 +4359,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "e9bea775-7eb6-438a-ab96-27d5f941e69d",
@@ -21346,11 +21342,7 @@
           "maxValue": 300000
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "393b88d7-1fbc-466a-9108-a7c1bafeb8d8",
@@ -23983,11 +23975,7 @@
           "maxValue": 385000
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "b65e5399-5bbc-4d1f-9148-9c122428dd94",
@@ -42689,11 +42677,7 @@
           "maxValue": 240000
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "07fddd60-30a7-45fb-8564-f0ad1cd75716",
@@ -44107,11 +44091,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "d6870f09-938d-4fc8-bdbe-7f557b3c659c",
@@ -44184,11 +44164,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "53479b67-0159-4012-88b9-b91d2fdad505",
@@ -44439,11 +44415,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "77cb72c4-04ad-448e-bc1f-836c314f13e8",
@@ -44620,11 +44592,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "6af8c527-2ac7-4a17-8f4b-e8450eae2a85",
@@ -45250,11 +45218,7 @@
           "maxValue": 240000
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
@@ -45327,11 +45291,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "6c6f0e3b-56b1-4431-bb83-0f400772c730",
@@ -45388,11 +45348,7 @@
           "maxValue": 295000
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "1f68b933-1b7f-46dd-9c55-6fe09f47fab7",
@@ -45934,11 +45890,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "b65bed61-32f9-470a-a857-51efc4c2cf40",
@@ -45962,8 +45914,8 @@
     },
     "jobUrl": "https://jobs.ashbyhq.com/openai/b65bed61-32f9-470a-a857-51efc4c2cf40",
     "applyUrl": "https://jobs.ashbyhq.com/openai/b65bed61-32f9-470a-a857-51efc4c2cf40/application",
-    "descriptionHtml": "<h1>About the team</h1><p style=\"min-height:1.5em\">Treasury supports OpenAI\u2019s growth by protecting liquidity, managing financial risk, and building the banking and financial infrastructure that enables the company to operate globally.</p><p style=\"min-height:1.5em\">Treasury Operations leads global cash management, funding operations, banking, payments, and operational controls. We partner across the business to support new products, international expansion, infrastructure investments, and complex financing arrangements. We are building an AI-native Treasury function that combines financial expertise, technology, and strong governance to support increasing scale and complexity.</p><p style=\"min-height:1.5em\"></p><h1>About the role</h1><p style=\"min-height:1.5em\">Reporting to the Head of Treasury Operations, you will help shape OpenAI\u2019s global cash strategy and lead the Treasury work that makes new businesses, markets, and financing arrangements possible.</p><p style=\"min-height:1.5em\">You will develop recommendations for where cash should be held, how entities and businesses should be funded, and how Treasury\u2019s banking and liquidity structures should evolve. You will translate business priorities into practical funding strategies, operating frameworks, and implementation plans.</p><p style=\"min-height:1.5em\">This role connects cash planning with business strategy. You will assess funding requirements, identify constraints, evaluate alternatives, and ensure Treasury has an actionable plan to meet obligations across entities, currencies, and jurisdictions. You will also independently lead Treasury workstreams for new businesses, complex financing arrangements, global cash structures, and other strategic initiatives.</p><p style=\"min-height:1.5em\">The ideal candidate combines strong financial judgment with the ability to influence decisions and drive cross-functional delivery. You should be comfortable developing a strategic recommendation, working through its operational details, and taking responsibility for implementation.</p><p style=\"min-height:1.5em\"></p><h1>In This Role, You Will:</h1><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Develop global cash management strategies that balance business readiness, liquidity resilience, efficient cash utilization, and operational complexity.</p></li><li><p style=\"min-height:1.5em\">Own funding plans across entities, currencies, and businesses. Use forecasts, business plans, and contractual commitments to recommend funding amounts, sources, and timing, along with liquidity buffers, funding thresholds, and contingency actions for cash or transfer constraints.</p></li><li><p style=\"min-height:1.5em\">Design global cash structures with Tax, Legal, and Accounting. Evaluate cash concentration, pooling, intercompany funding, in-house banking, netting, and repatriation to improve access to cash and reduce idle balances.</p></li></ul><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Partner early with infrastructure, compute, hardware, advertising, and international business teams to shape funding, banking, collections, and settlement decisions.</p></li><li><p style=\"min-height:1.5em\">Translate complex financing terms into funds flows, funding schedules, and cash waterfalls. Define how Treasury will manage escrow, collateral, restricted cash, debt service, and related controls.</p></li><li><p style=\"min-height:1.5em\">Evaluate banking, collection, and payment structures across regions to improve funding reliability, cash access, settlement speed, and cost.</p></li><li><p style=\"min-height:1.5em\">Lead implementation of approved funding plans and turn them into repeatable launch plans.\u00a0</p></li><li><p style=\"min-height:1.5em\">Define requirements for cash visibility, funding alerts, scenario analysis, and exception handling. Use AI, automation, and data to improve funding decisions and reduce manual coordination.</p></li><li><p style=\"min-height:1.5em\">Build Treasury policies, delegated authorities, segregation of duties, and documentation into new funding structures. Establish continuity plans with qualified backup coverage for critical cash activities.</p></li></ul><p style=\"min-height:1.5em\"></p><h1>You Might Thrive In This Role If You Have:</h1><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Have 8+ years of relevant experience in corporate Treasury, global cash management, liquidity planning, Treasury advisory, or a related discipline, with a record of independently leading complex initiatives.</p></li><li><p style=\"min-height:1.5em\">Have strong experience developing cash-management and funding solutions for complex multinational organizations.</p></li><li><p style=\"min-height:1.5em\">Can interpret financial forecasts, business plans, and contractual commitments and translate them into clear Treasury decisions and actionable funding strategies.</p></li><li><p style=\"min-height:1.5em\">Understand cash pooling, intercompany funding, cross-border cash movements, banking structures, FX considerations, and the practical constraints on moving and accessing cash globally.</p></li><li><p style=\"min-height:1.5em\">Have independently led complex Treasury initiatives from problem definition and solution design through implementation and operating handoff.</p></li><li><p style=\"min-height:1.5em\">Bring intellectual curiosity and a practical interest in using AI, automation, and technology to improve Treasury decisions and operations.</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>About OpenAI</strong></p><p style=\"min-height:1.5em\">OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0</p><p style=\"min-height:1.5em\">We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. </p><p style=\"min-height:1.5em\">For additional information, please see <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://cdn.openai.com/policies/eeo-policy-statement.pdf\"><u>OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement</u></a>.</p><p style=\"min-height:1.5em\">Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.</p><p style=\"min-height:1.5em\">To notify OpenAI that you believe this job posting is non-compliant, please submit a report through <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://form.asana.com/?d=57018692298241&amp;k=5MqR40fZd7jlxVUh5J-UeA\">this form</a>. No response will be provided to inquiries unrelated to job posting compliance.</p><p style=\"min-height:1.5em\">We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&amp;d=57018692298241\"><u>link</u></a>.</p><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"c-link\" href=\"https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\">OpenAI Global Applicant Privacy Policy</a></p><p style=\"min-height:1.5em\">At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.</p>",
-    "descriptionPlain": "ABOUT THE TEAM\n\nTreasury supports OpenAI\u2019s growth by protecting liquidity, managing financial risk, and building the banking and financial infrastructure that enables the company to operate globally.\n\nTreasury Operations leads global cash management, funding operations, banking, payments, and operational controls. We partner across the business to support new products, international expansion, infrastructure investments, and complex financing arrangements. We are building an AI-native Treasury function that combines financial expertise, technology, and strong governance to support increasing scale and complexity.\n\n\n\n\nABOUT THE ROLE\n\nReporting to the Head of Treasury Operations, you will help shape OpenAI\u2019s global cash strategy and lead the Treasury work that makes new businesses, markets, and financing arrangements possible.\n\nYou will develop recommendations for where cash should be held, how entities and businesses should be funded, and how Treasury\u2019s banking and liquidity structures should evolve. You will translate business priorities into practical funding strategies, operating frameworks, and implementation plans.\n\nThis role connects cash planning with business strategy. You will assess funding requirements, identify constraints, evaluate alternatives, and ensure Treasury has an actionable plan to meet obligations across entities, currencies, and jurisdictions. You will also independently lead Treasury workstreams for new businesses, complex financing arrangements, global cash structures, and other strategic initiatives.\n\nThe ideal candidate combines strong financial judgment with the ability to influence decisions and drive cross-functional delivery. You should be comfortable developing a strategic recommendation, working through its operational details, and taking responsibility for implementation.\n\n\n\n\nIN THIS ROLE, YOU WILL:\n\n - Develop global cash management strategies that balance business readiness, liquidity resilience, efficient cash utilization, and operational complexity.\n\n - Own funding plans across entities, currencies, and businesses. Use forecasts, business plans, and contractual commitments to recommend funding amounts, sources, and timing, along with liquidity buffers, funding thresholds, and contingency actions for cash or transfer constraints.\n\n - Design global cash structures with Tax, Legal, and Accounting. Evaluate cash concentration, pooling, intercompany funding, in-house banking, netting, and repatriation to improve access to cash and reduce idle balances.\n\n - Partner early with infrastructure, compute, hardware, advertising, and international business teams to shape funding, banking, collections, and settlement decisions.\n\n - Translate complex financing terms into funds flows, funding schedules, and cash waterfalls. Define how Treasury will manage escrow, collateral, restricted cash, debt service, and related controls.\n\n - Evaluate banking, collection, and payment structures across regions to improve funding reliability, cash access, settlement speed, and cost.\n\n - Lead implementation of approved funding plans and turn them into repeatable launch plans.\u00a0\n\n - Define requirements for cash visibility, funding alerts, scenario analysis, and exception handling. Use AI, automation, and data to improve funding decisions and reduce manual coordination.\n\n - Build Treasury policies, delegated authorities, segregation of duties, and documentation into new funding structures. Establish continuity plans with qualified backup coverage for critical cash activities.\n\n\n\n\nYOU MIGHT THRIVE IN THIS ROLE IF YOU HAVE:\n\n - Have 8+ years of relevant experience in corporate Treasury, global cash management, liquidity planning, Treasury advisory, or a related discipline, with a record of independently leading complex initiatives.\n\n - Have strong experience developing cash-management and funding solutions for complex multinational organizations.\n\n - Can interpret financial forecasts, business plans, and contractual commitments and translate them into clear Treasury decisions and actionable funding strategies.\n\n - Understand cash pooling, intercompany funding, cross-border cash movements, banking structures, FX considerations, and the practical constraints on moving and accessing cash globally.\n\n - Have independently led complex Treasury initiatives from problem definition and solution design through implementation and operating handoff.\n\n - Bring intellectual curiosity and a practical interest in using AI, automation, and technology to improve Treasury decisions and operations.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
+    "descriptionHtml": "<h1>About the team</h1><p style=\"min-height:1.5em\">Treasury supports OpenAI\u2019s growth by protecting liquidity, managing financial risk, and building the banking and financial infrastructure that enables the company to operate globally.</p><p style=\"min-height:1.5em\">Treasury Operations leads global cash management, funding operations, banking, payments, and operational controls. We partner across the business to support new products, international expansion, infrastructure investments, and complex financing arrangements. We are building an AI-native Treasury function that combines financial expertise, technology, and strong governance to support increasing scale and complexity.</p><p style=\"min-height:1.5em\"></p><h1>About the role</h1><p style=\"min-height:1.5em\">Reporting to the Head of Treasury Operations, you will help shape OpenAI\u2019s global cash strategy and lead the Treasury work that makes new businesses, markets, and financing arrangements possible.</p><p style=\"min-height:1.5em\">You will develop recommendations for where cash should be held, how entities and businesses should be funded, and how Treasury\u2019s banking and liquidity structures should evolve. You will translate business priorities into practical funding strategies, operating frameworks, and implementation plans.</p><p style=\"min-height:1.5em\">This role connects cash planning with business strategy. You will assess funding requirements, identify constraints, evaluate alternatives, and ensure Treasury has an actionable plan to meet obligations across entities, currencies, and jurisdictions. You will also independently lead Treasury workstreams for new businesses, complex financing arrangements, global cash structures, and other strategic initiatives.</p><p style=\"min-height:1.5em\">The ideal candidate combines strong financial judgment with the ability to influence decisions and drive cross-functional delivery. You should be comfortable developing a strategic recommendation, working through its operational details, and taking responsibility for implementation.</p><p style=\"min-height:1.5em\"></p><h1>In This Role, You Will:</h1><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Develop global cash management strategies that balance business readiness, liquidity resilience, efficient cash utilization, and operational complexity.</p></li><li><p style=\"min-height:1.5em\">Own funding plans across entities, currencies, and businesses. Use forecasts, business plans, and contractual commitments to recommend funding amounts, sources, and timing, along with liquidity buffers, funding thresholds, and contingency actions for cash or transfer constraints.</p></li><li><p style=\"min-height:1.5em\">Design global cash structures with Tax, Legal, and Accounting. Evaluate cash concentration, pooling, intercompany funding, in-house banking, netting, and repatriation to improve access to cash and reduce idle balances.</p></li></ul><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Partner early with infrastructure, compute, hardware, advertising, and international business teams to shape funding, banking, collections, and settlement decisions.</p></li><li><p style=\"min-height:1.5em\">Translate complex financing terms into funds flows, funding schedules, and cash waterfalls. Define how Treasury will manage escrow, collateral, restricted cash, debt service, and related controls.</p></li><li><p style=\"min-height:1.5em\">Evaluate banking, collection, and payment structures across regions to improve funding reliability, cash access, settlement speed, and cost.</p></li><li><p style=\"min-height:1.5em\">Lead implementation of approved funding plans and turn them into repeatable launch plans.\u00a0</p></li><li><p style=\"min-height:1.5em\">Define requirements for cash visibility, funding alerts, scenario analysis, and exception handling. Use AI, automation, and data to improve funding decisions and reduce manual coordination.</p></li><li><p style=\"min-height:1.5em\">Build Treasury policies, delegated authorities, segregation of duties, and documentation into new funding structures. Establish continuity plans with qualified backup coverage for critical cash activities.</p></li></ul><p style=\"min-height:1.5em\"></p><h1>You Might Thrive In This Role If You Have:</h1><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Have 10+ years of relevant experience in corporate Treasury, global cash management, liquidity planning, Treasury advisory, or a related discipline, with a record of independently leading complex initiatives.</p></li><li><p style=\"min-height:1.5em\">Have strong experience developing cash-management and funding solutions for complex multinational organizations.</p></li><li><p style=\"min-height:1.5em\">Can interpret financial forecasts, business plans, and contractual commitments and translate them into clear Treasury decisions and actionable funding strategies.</p></li><li><p style=\"min-height:1.5em\">Expertise in cash pooling, intercompany funding, cross-border cash movements, banking structures, FX considerations, and the practical constraints on moving and accessing cash globally.</p></li><li><p style=\"min-height:1.5em\">Have independently led complex Treasury initiatives from problem definition and solution design through implementation and operating handoff.</p></li><li><p style=\"min-height:1.5em\">Bring intellectual curiosity and a practical interest in using AI, automation, and technology to improve Treasury decisions and operations.</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>About OpenAI</strong></p><p style=\"min-height:1.5em\">OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0</p><p style=\"min-height:1.5em\">We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. </p><p style=\"min-height:1.5em\">For additional information, please see <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://cdn.openai.com/policies/eeo-policy-statement.pdf\"><u>OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement</u></a>.</p><p style=\"min-height:1.5em\">Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.</p><p style=\"min-height:1.5em\">To notify OpenAI that you believe this job posting is non-compliant, please submit a report through <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://form.asana.com/?d=57018692298241&amp;k=5MqR40fZd7jlxVUh5J-UeA\">this form</a>. No response will be provided to inquiries unrelated to job posting compliance.</p><p style=\"min-height:1.5em\">We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&amp;d=57018692298241\"><u>link</u></a>.</p><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"c-link\" href=\"https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\">OpenAI Global Applicant Privacy Policy</a></p><p style=\"min-height:1.5em\">At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.</p>",
+    "descriptionPlain": "ABOUT THE TEAM\n\nTreasury supports OpenAI\u2019s growth by protecting liquidity, managing financial risk, and building the banking and financial infrastructure that enables the company to operate globally.\n\nTreasury Operations leads global cash management, funding operations, banking, payments, and operational controls. We partner across the business to support new products, international expansion, infrastructure investments, and complex financing arrangements. We are building an AI-native Treasury function that combines financial expertise, technology, and strong governance to support increasing scale and complexity.\n\n\n\n\nABOUT THE ROLE\n\nReporting to the Head of Treasury Operations, you will help shape OpenAI\u2019s global cash strategy and lead the Treasury work that makes new businesses, markets, and financing arrangements possible.\n\nYou will develop recommendations for where cash should be held, how entities and businesses should be funded, and how Treasury\u2019s banking and liquidity structures should evolve. You will translate business priorities into practical funding strategies, operating frameworks, and implementation plans.\n\nThis role connects cash planning with business strategy. You will assess funding requirements, identify constraints, evaluate alternatives, and ensure Treasury has an actionable plan to meet obligations across entities, currencies, and jurisdictions. You will also independently lead Treasury workstreams for new businesses, complex financing arrangements, global cash structures, and other strategic initiatives.\n\nThe ideal candidate combines strong financial judgment with the ability to influence decisions and drive cross-functional delivery. You should be comfortable developing a strategic recommendation, working through its operational details, and taking responsibility for implementation.\n\n\n\n\nIN THIS ROLE, YOU WILL:\n\n - Develop global cash management strategies that balance business readiness, liquidity resilience, efficient cash utilization, and operational complexity.\n\n - Own funding plans across entities, currencies, and businesses. Use forecasts, business plans, and contractual commitments to recommend funding amounts, sources, and timing, along with liquidity buffers, funding thresholds, and contingency actions for cash or transfer constraints.\n\n - Design global cash structures with Tax, Legal, and Accounting. Evaluate cash concentration, pooling, intercompany funding, in-house banking, netting, and repatriation to improve access to cash and reduce idle balances.\n\n - Partner early with infrastructure, compute, hardware, advertising, and international business teams to shape funding, banking, collections, and settlement decisions.\n\n - Translate complex financing terms into funds flows, funding schedules, and cash waterfalls. Define how Treasury will manage escrow, collateral, restricted cash, debt service, and related controls.\n\n - Evaluate banking, collection, and payment structures across regions to improve funding reliability, cash access, settlement speed, and cost.\n\n - Lead implementation of approved funding plans and turn them into repeatable launch plans.\u00a0\n\n - Define requirements for cash visibility, funding alerts, scenario analysis, and exception handling. Use AI, automation, and data to improve funding decisions and reduce manual coordination.\n\n - Build Treasury policies, delegated authorities, segregation of duties, and documentation into new funding structures. Establish continuity plans with qualified backup coverage for critical cash activities.\n\n\n\n\nYOU MIGHT THRIVE IN THIS ROLE IF YOU HAVE:\n\n - Have 10+ years of relevant experience in corporate Treasury, global cash management, liquidity planning, Treasury advisory, or a related discipline, with a record of independently leading complex initiatives.\n\n - Have strong experience developing cash-management and funding solutions for complex multinational organizations.\n\n - Can interpret financial forecasts, business plans, and contractual commitments and translate them into clear Treasury decisions and actionable funding strategies.\n\n - Expertise in cash pooling, intercompany funding, cross-border cash movements, banking structures, FX considerations, and the practical constraints on moving and accessing cash globally.\n\n - Have independently led complex Treasury initiatives from problem definition and solution design through implementation and operating handoff.\n\n - Bring intellectual curiosity and a practical interest in using AI, automation, and technology to improve Treasury decisions and operations.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
     "compensation": {
       "compensationTierSummary": "$216K \u2013 $240K \u2022 Offers Equity",
       "scrapeableCompensationSalarySummary": "$216K - $240K",
@@ -46011,11 +45963,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "01544f6d-d9df-4c89-8e82-3e096db4a48b",
@@ -46109,10 +46057,6 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-05T02:09:57.330313",
-    "last_seen": "2026-12-05T02:09:57.330313",
-    "days_since_listed": 0
+    }
   }
 ]
