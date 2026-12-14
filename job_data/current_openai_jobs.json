@@ -949,15 +949,6 @@
           "additionalInformation": null,
           "components": [
             {
-              "id": "99c8d552-5386-42fa-bc6d-4974a02c4368",
-              "summary": "Offers Equity",
-              "compensationType": "EquityCashValue",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": null,
-              "maxValue": null
-            },
-            {
               "id": "7f4b6a00-6aed-4754-a108-32965d99a494",
               "summary": "$165.4K \u2013 $228K",
               "compensationType": "Salary",
@@ -965,6 +956,15 @@
               "currencyCode": "USD",
               "minValue": 165400,
               "maxValue": 228000
+            },
+            {
+              "id": "99c8d552-5386-42fa-bc6d-4974a02c4368",
+              "summary": "Offers Equity",
+              "compensationType": "EquityCashValue",
+              "interval": "1 YEAR",
+              "currencyCode": "USD",
+              "minValue": null,
+              "maxValue": null
             }
           ]
         }
@@ -2418,15 +2418,6 @@
           "additionalInformation": null,
           "components": [
             {
-              "id": "a15ebac0-5309-4261-9f44-b3ff11b5017d",
-              "summary": "Offers Equity",
-              "compensationType": "EquityCashValue",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": null,
-              "maxValue": null
-            },
-            {
               "id": "a4fdb43e-3663-4b08-af75-2ae592c3465e",
               "summary": "$156.6K \u2013 $220.5K",
               "compensationType": "Salary",
@@ -2439,6 +2430,15 @@
               "id": "5403defa-4b0e-4f66-99e5-d904c04eb689",
               "summary": "Offers Commission",
               "compensationType": "Commission",
+              "interval": "1 YEAR",
+              "currencyCode": "USD",
+              "minValue": null,
+              "maxValue": null
+            },
+            {
+              "id": "a15ebac0-5309-4261-9f44-b3ff11b5017d",
+              "summary": "Offers Equity",
+              "compensationType": "EquityCashValue",
               "interval": "1 YEAR",
               "currencyCode": "USD",
               "minValue": null,
@@ -8361,6 +8361,15 @@
           "additionalInformation": null,
           "components": [
             {
+              "id": "440f1104-9328-4a62-a07f-750cc6240db8",
+              "summary": "Offers Equity",
+              "compensationType": "EquityCashValue",
+              "interval": "1 YEAR",
+              "currencyCode": "USD",
+              "minValue": null,
+              "maxValue": null
+            },
+            {
               "id": "d0c9ce4a-22be-4ebd-a28b-959b509c307d",
               "summary": "The base pay offered may vary depending on multiple individualized factors, including market location. $234.9K \u2013 $261K",
               "compensationType": "Salary",
@@ -8373,15 +8382,6 @@
               "id": "3f2d6358-7737-4987-88a2-fc7a7a13786a",
               "summary": "Offers Commission",
               "compensationType": "Commission",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": null,
-              "maxValue": null
-            },
-            {
-              "id": "440f1104-9328-4a62-a07f-750cc6240db8",
-              "summary": "Offers Equity",
-              "compensationType": "EquityCashValue",
               "interval": "1 YEAR",
               "currencyCode": "USD",
               "minValue": null,
@@ -15043,106 +15043,6 @@
     }
   },
   {
-    "id": "0b32c370-a2bb-4784-a326-67dfbb130ef5",
-    "title": "Account Director, Life Sciences",
-    "department": "Go To Market",
-    "team": "Sales",
-    "employmentType": "FullTime",
-    "location": "San Francisco",
-    "shouldDisplayCompensationOnJobPostings": true,
-    "secondaryLocations": [
-      {
-        "location": "New York City",
-        "address": {
-          "postalAddress": {
-            "addressRegion": "New York",
-            "addressCountry": "United States",
-            "addressLocality": "New York"
-          }
-        }
-      }
-    ],
-    "publishedAt": "2026-06-24T00:26:34.020+00:00",
-    "isListed": true,
-    "isRemote": true,
-    "workplaceType": "Hybrid",
-    "address": {
-      "postalAddress": {
-        "addressRegion": "California",
-        "addressCountry": "United States",
-        "addressLocality": "San Francisco"
-      }
-    },
-    "jobUrl": "https://jobs.ashbyhq.com/openai/0b32c370-a2bb-4784-a326-67dfbb130ef5",
-    "applyUrl": "https://jobs.ashbyhq.com/openai/0b32c370-a2bb-4784-a326-67dfbb130ef5/application",
-    "descriptionHtml": "<h2><strong>About the team</strong></h2><p style=\"min-height:1.5em\">OpenAI's mission is to build safe artificial general intelligence (AGI) which benefits all of humanity. This long-term undertaking brings the world's best scientists, engineers, and business professionals into one lab together to accomplish this.</p><p style=\"min-height:1.5em\">In pursuit of this mission, our Go To Market (GTM) team helps customers understand, adopt, and deploy OpenAI's technology across their most important workflows. The team is made up of Sales, Solutions, Support, Marketing, and Partnerships professionals who work together to bring AI to as many people and organizations as possible.</p><h2><br /><strong>About the role</strong></h2><p style=\"min-height:1.5em\">As an Account Director focused on Life Sciences, you will own executive-level relationships with organizations across biopharma, medical technology, and life science services. This includes pharmaceutical and biotechnology companies, medical device and diagnostics companies, contract research organizations, contract development and manufacturing organizations, research tools companies, and laboratory or scientific services providers.</p><p style=\"min-height:1.5em\">This is a role for someone who understands how life sciences companies create, validate, manufacture, commercialize, and support scientific and medical products. You will help these customers evaluate and deploy OpenAI's technology to accelerate R&amp;D, improve clinical and regulatory workflows, scale scientific and medical content operations, modernize commercial and field teams, and improve knowledge work across highly regulated environments.</p><p style=\"min-height:1.5em\">The role blends scientific literacy, enterprise sales discipline, technical curiosity, and relationship-driven account leadership. You will partner closely with solutions, research, product, legal, security, and compliance teams to design secure, responsible, and high-impact AI deployments for life sciences customers.</p><p style=\"min-height:1.5em\">This role can be remote but New York or San Francisco office locations are preferred. We use a hybrid work model of three days in the office per week and offer relocation assistance to new employees.<br /></p><h2><strong>In this role, you will:</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Manage a focused portfolio of strategic life sciences accounts across biopharma, medtech, diagnostics, CROs, CDMOs, and life science services</p></li><li><p style=\"min-height:1.5em\">Develop long-term account plans that map OpenAI capabilities to customer priorities across R&amp;D, clinical development, regulatory, manufacturing, medical affairs, commercial, and enterprise IT</p></li><li><p style=\"min-height:1.5em\">Lead complex, multi-stakeholder sales cycles with executives, technical leaders, scientific stakeholders, procurement, legal, privacy, security, and compliance teams</p></li><li><p style=\"min-height:1.5em\">Identify and shape high-value AI use cases such as drug discovery support, clinical trial operations, regulatory submissions, medical writing, pharmacovigilance, field enablement, customer operations, and enterprise knowledge workflows</p></li><li><p style=\"min-height:1.5em\">Partner with solutions and research engineering to design pilots and deployments that demonstrate measurable business, scientific, and operational impact</p></li><li><p style=\"min-height:1.5em\">Collaborate with privacy, security, legal, and compliance partners to support responsible AI deployment in regulated life sciences environments, including GxP and global data governance considerations</p></li><li><p style=\"min-height:1.5em\">Own revenue, consumption, pipeline, forecast accuracy, and expansion strategy for your accounts</p></li><li><p style=\"min-height:1.5em\">Monitor life sciences industry trends, regulatory shifts, competitive dynamics, and customer buying patterns to inform account strategy and the broader OpenAI go-to-market motion</p></li><li><p style=\"min-height:1.5em\">Represent OpenAI in life sciences industry forums and customer executive conversations, including settings such as JPM, BIO, HLTH, and targeted biopharma or medtech leadership events</p></li><li><p style=\"min-height:1.5em\">Partner cross-functionally with marketing, partnerships, communications, and product teams to build a repeatable life sciences go-to-market motion</p></li></ul><h2><strong>We're seeking someone with experience including:</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">14+ years selling complex enterprise software, cloud, AI, data, or platform solutions to life sciences customers</p></li><li><p style=\"min-height:1.5em\">A track record of building and growing strategic accounts across biopharma, medtech, diagnostics, CROs, CDMOs, life science services, or adjacent scientific industries</p></li><li><p style=\"min-height:1.5em\">Proven success achieving and exceeding multi-million-dollar annual revenue targets in complex, regulated enterprise environments</p></li><li><p style=\"min-height:1.5em\">Experience managing C-suite and senior stakeholder relationships across R&amp;D, clinical, regulatory, manufacturing, medical affairs, commercial, enterprise IT, security, and data organizations</p></li><li><p style=\"min-height:1.5em\">Strong understanding of life sciences workflows such as drug discovery, translational research, clinical development, regulatory submissions, quality, manufacturing, medical affairs, market access, and commercial operations</p></li><li><p style=\"min-height:1.5em\">Familiarity with data privacy, security, compliance, validation, GxP, and responsible AI considerations relevant to life sciences companies</p></li><li><p style=\"min-height:1.5em\">Demonstrated ability to create account strategy, navigate large buying committees, build executive consensus, and close complex platform or transformation deals</p></li><li><p style=\"min-height:1.5em\">Ability to translate technical AI capabilities into concrete business, scientific, and operational outcomes for life sciences customers</p></li></ul><h2><strong>You might thrive in this role if you:</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Are energized by helping life sciences companies use AI to advance scientific discovery, product development, and commercial impact</p></li><li><p style=\"min-height:1.5em\">Can translate complex scientific, technical, regulatory, and business needs into clear AI adoption strategies</p></li><li><p style=\"min-height:1.5em\">Are comfortable selling to both technical and non-technical executives across R&amp;D, commercial, IT, data, security, legal, and compliance functions</p></li><li><p style=\"min-height:1.5em\">Bring curiosity about biology, medicine, devices, diagnostics, research services, and the changing operating model of life sciences companies</p></li><li><p style=\"min-height:1.5em\">Are a builder who enjoys creating repeatable sales motions, customer narratives, and proof points in an emerging market</p></li><li><p style=\"min-height:1.5em\">Are a strategic account leader who can move from executive vision to practical pilot design, adoption planning, expansion strategy, and measurable customer impact</p></li><li><p style=\"min-height:1.5em\">Are comfortable operating with ambiguity and creating clarity across complex, cross-functional engagements</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>About OpenAI</strong></p><p style=\"min-height:1.5em\">OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0</p><p style=\"min-height:1.5em\">We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. </p><p style=\"min-height:1.5em\">For additional information, please see <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://cdn.openai.com/policies/eeo-policy-statement.pdf\"><u>OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement</u></a>.</p><p style=\"min-height:1.5em\">Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.</p><p style=\"min-height:1.5em\">To notify OpenAI that you believe this job posting is non-compliant, please submit a report through <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://form.asana.com/?d=57018692298241&amp;k=5MqR40fZd7jlxVUh5J-UeA\">this form</a>. No response will be provided to inquiries unrelated to job posting compliance.</p><p style=\"min-height:1.5em\">We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&amp;d=57018692298241\"><u>link</u></a>.</p><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"c-link\" href=\"https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\">OpenAI Global Applicant Privacy Policy</a></p><p style=\"min-height:1.5em\">At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.</p>",
-    "descriptionPlain": "ABOUT THE TEAM\n\nOpenAI's mission is to build safe artificial general intelligence (AGI) which benefits all of humanity. This long-term undertaking brings the world's best scientists, engineers, and business professionals into one lab together to accomplish this.\n\nIn pursuit of this mission, our Go To Market (GTM) team helps customers understand, adopt, and deploy OpenAI's technology across their most important workflows. The team is made up of Sales, Solutions, Support, Marketing, and Partnerships professionals who work together to bring AI to as many people and organizations as possible.\n\n\n\nABOUT THE ROLE\n\nAs an Account Director focused on Life Sciences, you will own executive-level relationships with organizations across biopharma, medical technology, and life science services. This includes pharmaceutical and biotechnology companies, medical device and diagnostics companies, contract research organizations, contract development and manufacturing organizations, research tools companies, and laboratory or scientific services providers.\n\nThis is a role for someone who understands how life sciences companies create, validate, manufacture, commercialize, and support scientific and medical products. You will help these customers evaluate and deploy OpenAI's technology to accelerate R&D, improve clinical and regulatory workflows, scale scientific and medical content operations, modernize commercial and field teams, and improve knowledge work across highly regulated environments.\n\nThe role blends scientific literacy, enterprise sales discipline, technical curiosity, and relationship-driven account leadership. You will partner closely with solutions, research, product, legal, security, and compliance teams to design secure, responsible, and high-impact AI deployments for life sciences customers.\n\nThis role can be remote but New York or San Francisco office locations are preferred. We use a hybrid work model of three days in the office per week and offer relocation assistance to new employees.\n\n\n\nIN THIS ROLE, YOU WILL:\n\n - Manage a focused portfolio of strategic life sciences accounts across biopharma, medtech, diagnostics, CROs, CDMOs, and life science services\n\n - Develop long-term account plans that map OpenAI capabilities to customer priorities across R&D, clinical development, regulatory, manufacturing, medical affairs, commercial, and enterprise IT\n\n - Lead complex, multi-stakeholder sales cycles with executives, technical leaders, scientific stakeholders, procurement, legal, privacy, security, and compliance teams\n\n - Identify and shape high-value AI use cases such as drug discovery support, clinical trial operations, regulatory submissions, medical writing, pharmacovigilance, field enablement, customer operations, and enterprise knowledge workflows\n\n - Partner with solutions and research engineering to design pilots and deployments that demonstrate measurable business, scientific, and operational impact\n\n - Collaborate with privacy, security, legal, and compliance partners to support responsible AI deployment in regulated life sciences environments, including GxP and global data governance considerations\n\n - Own revenue, consumption, pipeline, forecast accuracy, and expansion strategy for your accounts\n\n - Monitor life sciences industry trends, regulatory shifts, competitive dynamics, and customer buying patterns to inform account strategy and the broader OpenAI go-to-market motion\n\n - Represent OpenAI in life sciences industry forums and customer executive conversations, including settings such as JPM, BIO, HLTH, and targeted biopharma or medtech leadership events\n\n - Partner cross-functionally with marketing, partnerships, communications, and product teams to build a repeatable life sciences go-to-market motion\n\n\nWE'RE SEEKING SOMEONE WITH EXPERIENCE INCLUDING:\n\n - 14+ years selling complex enterprise software, cloud, AI, data, or platform solutions to life sciences customers\n\n - A track record of building and growing strategic accounts across biopharma, medtech, diagnostics, CROs, CDMOs, life science services, or adjacent scientific industries\n\n - Proven success achieving and exceeding multi-million-dollar annual revenue targets in complex, regulated enterprise environments\n\n - Experience managing C-suite and senior stakeholder relationships across R&D, clinical, regulatory, manufacturing, medical affairs, commercial, enterprise IT, security, and data organizations\n\n - Strong understanding of life sciences workflows such as drug discovery, translational research, clinical development, regulatory submissions, quality, manufacturing, medical affairs, market access, and commercial operations\n\n - Familiarity with data privacy, security, compliance, validation, GxP, and responsible AI considerations relevant to life sciences companies\n\n - Demonstrated ability to create account strategy, navigate large buying committees, build executive consensus, and close complex platform or transformation deals\n\n - Ability to translate technical AI capabilities into concrete business, scientific, and operational outcomes for life sciences customers\n\n\nYOU MIGHT THRIVE IN THIS ROLE IF YOU:\n\n - Are energized by helping life sciences companies use AI to advance scientific discovery, product development, and commercial impact\n\n - Can translate complex scientific, technical, regulatory, and business needs into clear AI adoption strategies\n\n - Are comfortable selling to both technical and non-technical executives across R&D, commercial, IT, data, security, legal, and compliance functions\n\n - Bring curiosity about biology, medicine, devices, diagnostics, research services, and the changing operating model of life sciences companies\n\n - Are a builder who enjoys creating repeatable sales motions, customer narratives, and proof points in an emerging market\n\n - Are a strategic account leader who can move from executive vision to practical pilot design, adoption planning, expansion strategy, and measurable customer impact\n\n - Are comfortable operating with ambiguity and creating clarity across complex, cross-functional engagements\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
-    "compensation": {
-      "compensationTierSummary": "$200K \u2022 Offers Equity \u2022 Offers Commission",
-      "scrapeableCompensationSalarySummary": "$200K",
-      "compensationTiers": [
-        {
-          "id": "90ee3392-1de7-4856-ac04-10ced9013f76",
-          "tierSummary": "Base Salary $200K \u2022 Offers Equity \u2022 Offers Commission",
-          "title": null,
-          "additionalInformation": null,
-          "components": [
-            {
-              "id": "75f3e931-dd07-4441-99a7-09e93a7c889d",
-              "summary": "Offers Commission",
-              "compensationType": "Commission",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": null,
-              "maxValue": null
-            },
-            {
-              "id": "c22a85c9-df8a-41f9-b816-cf810e8a2ef4",
-              "summary": "Offers Equity",
-              "compensationType": "EquityCashValue",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": null,
-              "maxValue": null
-            },
-            {
-              "id": "b080849d-30b9-4e5f-b897-b017dff7f785",
-              "summary": "Base Salary $200K",
-              "compensationType": "Salary",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": 200000,
-              "maxValue": 200000
-            }
-          ]
-        }
-      ],
-      "summaryComponents": [
-        {
-          "compensationType": "Commission",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": null,
-          "maxValue": null
-        },
-        {
-          "compensationType": "EquityCashValue",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": null,
-          "maxValue": null
-        },
-        {
-          "compensationType": "Salary",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": 200000,
-          "maxValue": 200000
-        }
-      ]
-    }
-  },
-  {
     "id": "6cf91ff5-a811-435c-bf93-f3d958896599",
     "title": "RTL Design Engineer \u2013 Interconnect & Network Datapath",
     "department": "Scaling",
@@ -18753,7 +18653,28 @@
     "employmentType": "FullTime",
     "location": "San Francisco",
     "shouldDisplayCompensationOnJobPostings": true,
-    "secondaryLocations": [],
+    "secondaryLocations": [
+      {
+        "location": "Seattle",
+        "address": {
+          "postalAddress": {
+            "addressRegion": "Washington",
+            "addressCountry": "United States",
+            "addressLocality": "Seattle"
+          }
+        }
+      },
+      {
+        "location": "Mountain View",
+        "address": {
+          "postalAddress": {
+            "addressRegion": "California",
+            "addressCountry": "United States",
+            "addressLocality": "Mountain View"
+          }
+        }
+      }
+    ],
     "publishedAt": "2026-10-21T19:56:34.883+00:00",
     "isListed": true,
     "isRemote": false,
@@ -18770,17 +18691,17 @@
     "descriptionHtml": "<p style=\"min-height:1.5em\">The Cyber Applied AI Architect Manager leads a team of customer-facing architects who partner with customers throughout the full lifecycle\u2014from technical discovery and architecture design through implementation, deployment, and adoption. As a hands-on people leader, you\u2019ll hire, coach, and develop the team while helping shape its technical approach and customer engagement model. You and your team will work closely with Sales and Solutions Engineering to understand customer security priorities and design AI-enabled solutions using OpenAI models, APIs, Codex, and agentic workflows.</p><p style=\"min-height:1.5em\">After a customer commits, your team will remain engaged to translate the proposed solution into a production-ready implementation. You\u2019ll provide architectural guidance, support complex technical decisions and escalations, and ensure consistent delivery across customer engagements. The work spans security workflows such as secure code review, vulnerability management, threat detection, incident response, SOC operations, and GRC automation.</p><p style=\"min-height:1.5em\">In this role, you will:</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Hire, coach, and develop a team of Cyber Applied AI Architects, setting clear expectations for technical excellence, customer impact, and career growth.</p></li><li><p style=\"min-height:1.5em\">Establish team priorities, allocate resources, and balance pre-sales engagements with post-sales implementation and adoption.</p></li><li><p style=\"min-height:1.5em\">Lead technical discovery with security executives, practitioners, architects, and engineering teams.</p></li><li><p style=\"min-height:1.5em\">Partner with Sales and Solutions Engineering on AI solution design, demonstrations, workshops, technical validation, and proofs of concept.</p></li><li><p style=\"min-height:1.5em\">Guide your team in translating customer requirements into clear solution architectures, implementation plans, success criteria, and technical milestones.</p></li><li><p style=\"min-height:1.5em\">Oversee solutions from pre-sales architecture and prototyping through production deployment and adoption.</p></li><li><p style=\"min-height:1.5em\">Serve as a senior technical partner for strategic customers, coordinating stakeholders and internal Product, Engineering, Security, and GTM teams.</p></li><li><p style=\"min-height:1.5em\">Remain hands-on in designing, building, and troubleshooting complex integrations involving OpenAI models and APIs, Codex, agents, security tools, cloud platforms, and enterprise workflows.</p></li><li><p style=\"min-height:1.5em\">Set standards for architectural reviews, evaluation frameworks, governance controls, guardrails, monitoring, and human-review processes.</p></li><li><p style=\"min-height:1.5em\">Identify technical risks, resolve escalations, and turn customer feedback into actionable product and engineering priorities.</p></li><li><p style=\"min-height:1.5em\">Measure team performance, customer adoption, and business impact, ensuring AI-enabled solutions deliver meaningful security outcomes.</p></li><li><p style=\"min-height:1.5em\">Build reusable reference architectures, playbooks, demonstrations, and best practices that help the team scale.</p></li></ul><p style=\"min-height:1.5em\">You might thrive in this role if you:</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Have experience hiring, managing, and developing customer-facing technical teams across solutions architecture, engineering, implementation, or professional services.</p></li><li><p style=\"min-height:1.5em\">Bring experience spanning both pre-sales technical engagement and post-sales delivery, with ownership of customer outcomes.</p></li><li><p style=\"min-height:1.5em\">Have hands-on cybersecurity expertise across areas such as AppSec, DevSecOps, cloud security, SOC, incident response, vulnerability management, identity, or security architecture.</p></li><li><p style=\"min-height:1.5em\">Can coach architects, lead executive-level technical conversations, and remain comfortable designing, building, and troubleshooting solutions.</p></li><li><p style=\"min-height:1.5em\">Have experience applying AI models, APIs, or agentic patterns to practical workflows and guiding pilots into production.</p></li><li><p style=\"min-height:1.5em\">Can prioritize across customer engagements, manage technical escalations, and communicate architectural decisions and tradeoffs clearly.</p></li><li><p style=\"min-height:1.5em\">Enjoy building teams and operating models in ambiguous environments while taking ownership of measurable customer adoption and impact.</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>About OpenAI</strong></p><p style=\"min-height:1.5em\">OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0</p><p style=\"min-height:1.5em\">We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. </p><p style=\"min-height:1.5em\">For additional information, please see <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://cdn.openai.com/policies/eeo-policy-statement.pdf\"><u>OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement</u></a>.</p><p style=\"min-height:1.5em\">Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.</p><p style=\"min-height:1.5em\">To notify OpenAI that you believe this job posting is non-compliant, please submit a report through <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://form.asana.com/?d=57018692298241&amp;k=5MqR40fZd7jlxVUh5J-UeA\">this form</a>. No response will be provided to inquiries unrelated to job posting compliance.</p><p style=\"min-height:1.5em\">We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&amp;d=57018692298241\"><u>link</u></a>.</p><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"c-link\" href=\"https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\">OpenAI Global Applicant Privacy Policy</a></p><p style=\"min-height:1.5em\">At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.</p>",
     "descriptionPlain": "The Cyber Applied AI Architect Manager leads a team of customer-facing architects who partner with customers throughout the full lifecycle\u2014from technical discovery and architecture design through implementation, deployment, and adoption. As a hands-on people leader, you\u2019ll hire, coach, and develop the team while helping shape its technical approach and customer engagement model. You and your team will work closely with Sales and Solutions Engineering to understand customer security priorities and design AI-enabled solutions using OpenAI models, APIs, Codex, and agentic workflows.\n\nAfter a customer commits, your team will remain engaged to translate the proposed solution into a production-ready implementation. You\u2019ll provide architectural guidance, support complex technical decisions and escalations, and ensure consistent delivery across customer engagements. The work spans security workflows such as secure code review, vulnerability management, threat detection, incident response, SOC operations, and GRC automation.\n\nIn this role, you will:\n\n - Hire, coach, and develop a team of Cyber Applied AI Architects, setting clear expectations for technical excellence, customer impact, and career growth.\n\n - Establish team priorities, allocate resources, and balance pre-sales engagements with post-sales implementation and adoption.\n\n - Lead technical discovery with security executives, practitioners, architects, and engineering teams.\n\n - Partner with Sales and Solutions Engineering on AI solution design, demonstrations, workshops, technical validation, and proofs of concept.\n\n - Guide your team in translating customer requirements into clear solution architectures, implementation plans, success criteria, and technical milestones.\n\n - Oversee solutions from pre-sales architecture and prototyping through production deployment and adoption.\n\n - Serve as a senior technical partner for strategic customers, coordinating stakeholders and internal Product, Engineering, Security, and GTM teams.\n\n - Remain hands-on in designing, building, and troubleshooting complex integrations involving OpenAI models and APIs, Codex, agents, security tools, cloud platforms, and enterprise workflows.\n\n - Set standards for architectural reviews, evaluation frameworks, governance controls, guardrails, monitoring, and human-review processes.\n\n - Identify technical risks, resolve escalations, and turn customer feedback into actionable product and engineering priorities.\n\n - Measure team performance, customer adoption, and business impact, ensuring AI-enabled solutions deliver meaningful security outcomes.\n\n - Build reusable reference architectures, playbooks, demonstrations, and best practices that help the team scale.\n\nYou might thrive in this role if you:\n\n - Have experience hiring, managing, and developing customer-facing technical teams across solutions architecture, engineering, implementation, or professional services.\n\n - Bring experience spanning both pre-sales technical engagement and post-sales delivery, with ownership of customer outcomes.\n\n - Have hands-on cybersecurity expertise across areas such as AppSec, DevSecOps, cloud security, SOC, incident response, vulnerability management, identity, or security architecture.\n\n - Can coach architects, lead executive-level technical conversations, and remain comfortable designing, building, and troubleshooting solutions.\n\n - Have experience applying AI models, APIs, or agentic patterns to practical workflows and guiding pilots into production.\n\n - Can prioritize across customer engagements, manage technical escalations, and communicate architectural decisions and tradeoffs clearly.\n\n - Enjoy building teams and operating models in ambiguous environments while taking ownership of measurable customer adoption and impact.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
     "compensation": {
-      "compensationTierSummary": "$217K \u2013 $241K \u2022 Offers Equity \u2022 Offers Commission",
-      "scrapeableCompensationSalarySummary": "$217K - $241K",
+      "compensationTierSummary": "$345K \u2013 $395K \u2022 Offers Equity \u2022 Offers Commission",
+      "scrapeableCompensationSalarySummary": "$345K - $395K",
       "compensationTiers": [
         {
-          "id": "b0b3813a-a4b8-477b-8718-2faebc471b80",
-          "tierSummary": "$217K \u2013 $241K \u2022 Offers Equity \u2022 Offers Commission",
+          "id": "05fa4bd4-3c72-414d-aa8c-bb1684805d4a",
+          "tierSummary": "$345K \u2013 $395K \u2022 Offers Equity \u2022 Offers Commission",
           "title": null,
           "additionalInformation": null,
           "components": [
             {
-              "id": "9ea579fd-5139-4e04-8cac-d4e0a280fdf7",
+              "id": "a90f3d23-6374-48cd-9163-f9978b602911",
               "summary": "Offers Equity",
               "compensationType": "EquityCashValue",
               "interval": "1 YEAR",
@@ -18789,16 +18710,16 @@
               "maxValue": null
             },
             {
-              "id": "9f44cf1f-1f71-4f78-bd49-1f3caf0c24f9",
-              "summary": "$217K \u2013 $241K",
+              "id": "4cfad221-38ca-4357-835e-2c39cdbf7dbd",
+              "summary": "$345K \u2013 $395K",
               "compensationType": "Salary",
               "interval": "1 YEAR",
               "currencyCode": "USD",
-              "minValue": 217000,
-              "maxValue": 241000
+              "minValue": 345000,
+              "maxValue": 395000
             },
             {
-              "id": "ccf4a1ce-6d4c-47a3-95c3-58bafc8bf935",
+              "id": "0f52989c-daa9-41ea-9c0e-941e90a828b8",
               "summary": "Offers Commission",
               "compensationType": "Commission",
               "interval": "1 YEAR",
@@ -18821,8 +18742,8 @@
           "compensationType": "Salary",
           "interval": "1 YEAR",
           "currencyCode": "USD",
-          "minValue": 217000,
-          "maxValue": 241000
+          "minValue": 345000,
+          "maxValue": 395000
         },
         {
           "compensationType": "Commission",
@@ -26208,15 +26129,6 @@
           "additionalInformation": null,
           "components": [
             {
-              "id": "a9e91f9c-2bef-4da6-94f4-45fb33a21788",
-              "summary": "$145.8K \u2013 $279K",
-              "compensationType": "Salary",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": 145800,
-              "maxValue": 279000
-            },
-            {
               "id": "ed364e2a-777f-4c82-b2e4-30ac2292c5ab",
               "summary": "Offers Equity",
               "compensationType": "EquityCashValue",
@@ -26224,6 +26136,15 @@
               "currencyCode": "USD",
               "minValue": null,
               "maxValue": null
+            },
+            {
+              "id": "a9e91f9c-2bef-4da6-94f4-45fb33a21788",
+              "summary": "$145.8K \u2013 $279K",
+              "compensationType": "Salary",
+              "interval": "1 YEAR",
+              "currencyCode": "USD",
+              "minValue": 145800,
+              "maxValue": 279000
             }
           ]
         },
@@ -26234,15 +26155,6 @@
           "additionalInformation": null,
           "components": [
             {
-              "id": "874b0792-bcb1-4c2b-b3ec-cfc124aff78e",
-              "summary": "$129.6K \u2013 $248K",
-              "compensationType": "Salary",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": 129600,
-              "maxValue": 248000
-            },
-            {
               "id": "b8b64d86-d5ae-4fc8-8427-1e43bac37c0b",
               "summary": "Offers Equity",
               "compensationType": "EquityCashValue",
@@ -26250,6 +26162,15 @@
               "currencyCode": "USD",
               "minValue": null,
               "maxValue": null
+            },
+            {
+              "id": "874b0792-bcb1-4c2b-b3ec-cfc124aff78e",
+              "summary": "$129.6K \u2013 $248K",
+              "compensationType": "Salary",
+              "interval": "1 YEAR",
+              "currencyCode": "USD",
+              "minValue": 129600,
+              "maxValue": 248000
             }
           ]
         }
@@ -27703,79 +27624,6 @@
           "currencyCode": "USD",
           "minValue": 239000,
           "maxValue": 239000
-        }
-      ]
-    }
-  },
-  {
-    "id": "d089cc3e-e81e-42b7-be77-23bbc9d02431",
-    "title": "ITAV Event Technical Producer",
-    "department": "IT",
-    "team": "IT",
-    "employmentType": "FullTime",
-    "location": "San Francisco",
-    "shouldDisplayCompensationOnJobPostings": true,
-    "secondaryLocations": [],
-    "publishedAt": "2026-10-02T19:55:42.991+00:00",
-    "isListed": true,
-    "isRemote": false,
-    "workplaceType": "OnSite",
-    "address": {
-      "postalAddress": {
-        "addressRegion": "California",
-        "addressCountry": "United States",
-        "addressLocality": "San Francisco"
-      }
-    },
-    "jobUrl": "https://jobs.ashbyhq.com/openai/d089cc3e-e81e-42b7-be77-23bbc9d02431",
-    "applyUrl": "https://jobs.ashbyhq.com/openai/d089cc3e-e81e-42b7-be77-23bbc9d02431/application",
-    "descriptionHtml": "<p style=\"min-height:1.5em\"><strong>About the Team</strong></p><p style=\"min-height:1.5em\">OpenAI\u2019s IT organization supports the mission of deploying artificial general intelligence (AGI) for the benefit of all. Our team is committed to providing seamless technological support and solutions to ensure that all OpenAI employees are well-equipped and connected. This enables them to contribute effectively towards our AI research, corporate operations and product initiatives.</p><p style=\"min-height:1.5em\"><strong>About the Role</strong></p><p style=\"min-height:1.5em\">As an ITAV Event Technical Producer at OpenAI, you will lead technical production for complex internal and external events across multiple sites, from early planning through rehearsal and live delivery. You will partner with internal stakeholders and technical teams to translate event requirements into clear production plans. You will coordinate internal and external crews, direct large, distributed shows and coordinate cross-site handoffs, and use your technical expertise to resolve production challenges and make informed tradeoffs. You will also build reusable production practices and AI workflows, improve how teams deliver events, and mentor peers and junior crew members.</p><p style=\"min-height:1.5em\"><strong>This is a full-time, onsite role requiring five days per week in San Francisco. Travel to other OpenAI locations is required as needed for assigned events.</strong></p><p style=\"min-height:1.5em\"><strong>In this role, you will:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Lead technical production for complex internal, hybrid, and distributed events from early planning and scoping through rehearsal, live delivery, and debrief.</p></li><li><p style=\"min-height:1.5em\">Align Internal Comms, Marketing, Brand Experience, and Workplace on audience goals, requirements, scope, dependencies, and decision owners. Turn ambiguous or competing needs into an agreed production plan and readiness criteria.</p></li><li><p style=\"min-height:1.5em\">Configure and operate live audio, video switching, cameras, playback, conferencing, streaming, and recording systems for the agreed production.</p></li><li><p style=\"min-height:1.5em\">Integrate the run of show across sites and lead multiple crews globally for all-company events. Align technical cues, rehearsals, content handoffs, schedules, and contingencies with partner teams to deliver one cohesive event.</p></li><li><p style=\"min-height:1.5em\">Lead rehearsals and validate the complete audience experience, including remote contribution, playback, recording, and tested backup paths.</p></li><li><p style=\"min-height:1.5em\">Independently prioritize technical production tradeoffs and lead risk reviews and incident response. Resolve ambiguity within your scope, and seek guidance for complex situations or decisions owned by event, staffing, budget, or engineering partners.</p></li><li><p style=\"min-height:1.5em\">Build reusable production plans, show files, runbooks, and change-control practices. Coach peers and junior crew members to use them independently and verify improvements in readiness, troubleshooting, and execution.</p></li><li><p style=\"min-height:1.5em\">Set a prioritized roadmap for production improvements using audience feedback, debriefs, and recurring failures. Lead workflow changes across teams and define permanent-system improvements with AV Engineering.</p></li><li><p style=\"min-height:1.5em\">Identify repeatable production work and build AI and agentic workflows with partner teams. Validate results, establish operating and maintenance ownership, support adoption, and measure preparation effort or reliability improvements.</p></li></ul><p style=\"min-height:1.5em\"><strong>You might thrive in this role if you have:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Experience leading complex live or hybrid productions across multiple teams, from ambiguous requirements through rehearsal, delivery, and debrief.</p></li><li><p style=\"min-height:1.5em\">Advanced expertise in multiple live-production domains, such as audio, video, conferencing, streaming, or AV-over-IP, and the ability to diagnose complex interactions across the complete signal path.</p></li><li><p style=\"min-height:1.5em\">Experience configuring and operating professional production systems and creating reusable show files or control workflows.</p></li><li><p style=\"min-height:1.5em\">Practical AV-over-IP and networking knowledge sufficient to troubleshoot live media, timing, and connectivity with engineering partners.</p></li><li><p style=\"min-height:1.5em\">Experience independently resolving ambiguous production problems, setting detailed plans, and prioritizing tradeoffs while seeking guidance when complexity or decision authority requires it.</p></li><li><p style=\"min-height:1.5em\">Demonstrated ownership of rehearsals, technical readiness, failover testing, and calm incident response for high-priority productions.</p></li><li><p style=\"min-height:1.5em\">Ability to lead crews and influence partner teams without reporting authority, with clear boundaries for content, brand, budget, staffing, and engineering decisions.</p></li><li><p style=\"min-height:1.5em\">Experience working with communications, marketing, brand or creative experience, Workplace, and technical partners on complex events, including sensitive planning and late changes.</p></li><li><p style=\"min-height:1.5em\">Experience building reusable production frameworks and validated AI workflows, guiding team adoption, and mentoring peers or junior staff with measurable improvements in their capability.</p></li><li><p style=\"min-height:1.5em\">Experience with multi-space or multi-location productions and sensitive executive events is a plus.</p></li><li><p style=\"min-height:1.5em\">Experience with systems such as Q-SYS, Dante, Ross, Vizrt, or comparable production platforms is a plus.</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>About OpenAI</strong></p><p style=\"min-height:1.5em\">OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0</p><p style=\"min-height:1.5em\">We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. </p><p style=\"min-height:1.5em\">For additional information, please see <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://cdn.openai.com/policies/eeo-policy-statement.pdf\"><u>OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement</u></a>.</p><p style=\"min-height:1.5em\">Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.</p><p style=\"min-height:1.5em\">To notify OpenAI that you believe this job posting is non-compliant, please submit a report through <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://form.asana.com/?d=57018692298241&amp;k=5MqR40fZd7jlxVUh5J-UeA\">this form</a>. No response will be provided to inquiries unrelated to job posting compliance.</p><p style=\"min-height:1.5em\">We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&amp;d=57018692298241\"><u>link</u></a>.</p><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"c-link\" href=\"https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\">OpenAI Global Applicant Privacy Policy</a></p><p style=\"min-height:1.5em\">At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.</p>",
-    "descriptionPlain": "About the Team\n\nOpenAI\u2019s IT organization supports the mission of deploying artificial general intelligence (AGI) for the benefit of all. Our team is committed to providing seamless technological support and solutions to ensure that all OpenAI employees are well-equipped and connected. This enables them to contribute effectively towards our AI research, corporate operations and product initiatives.\n\nAbout the Role\n\nAs an ITAV Event Technical Producer at OpenAI, you will lead technical production for complex internal and external events across multiple sites, from early planning through rehearsal and live delivery. You will partner with internal stakeholders and technical teams to translate event requirements into clear production plans. You will coordinate internal and external crews, direct large, distributed shows and coordinate cross-site handoffs, and use your technical expertise to resolve production challenges and make informed tradeoffs. You will also build reusable production practices and AI workflows, improve how teams deliver events, and mentor peers and junior crew members.\n\nThis is a full-time, onsite role requiring five days per week in San Francisco. Travel to other OpenAI locations is required as needed for assigned events.\n\nIn this role, you will:\n\n - Lead technical production for complex internal, hybrid, and distributed events from early planning and scoping through rehearsal, live delivery, and debrief.\n\n - Align Internal Comms, Marketing, Brand Experience, and Workplace on audience goals, requirements, scope, dependencies, and decision owners. Turn ambiguous or competing needs into an agreed production plan and readiness criteria.\n\n - Configure and operate live audio, video switching, cameras, playback, conferencing, streaming, and recording systems for the agreed production.\n\n - Integrate the run of show across sites and lead multiple crews globally for all-company events. Align technical cues, rehearsals, content handoffs, schedules, and contingencies with partner teams to deliver one cohesive event.\n\n - Lead rehearsals and validate the complete audience experience, including remote contribution, playback, recording, and tested backup paths.\n\n - Independently prioritize technical production tradeoffs and lead risk reviews and incident response. Resolve ambiguity within your scope, and seek guidance for complex situations or decisions owned by event, staffing, budget, or engineering partners.\n\n - Build reusable production plans, show files, runbooks, and change-control practices. Coach peers and junior crew members to use them independently and verify improvements in readiness, troubleshooting, and execution.\n\n - Set a prioritized roadmap for production improvements using audience feedback, debriefs, and recurring failures. Lead workflow changes across teams and define permanent-system improvements with AV Engineering.\n\n - Identify repeatable production work and build AI and agentic workflows with partner teams. Validate results, establish operating and maintenance ownership, support adoption, and measure preparation effort or reliability improvements.\n\nYou might thrive in this role if you have:\n\n - Experience leading complex live or hybrid productions across multiple teams, from ambiguous requirements through rehearsal, delivery, and debrief.\n\n - Advanced expertise in multiple live-production domains, such as audio, video, conferencing, streaming, or AV-over-IP, and the ability to diagnose complex interactions across the complete signal path.\n\n - Experience configuring and operating professional production systems and creating reusable show files or control workflows.\n\n - Practical AV-over-IP and networking knowledge sufficient to troubleshoot live media, timing, and connectivity with engineering partners.\n\n - Experience independently resolving ambiguous production problems, setting detailed plans, and prioritizing tradeoffs while seeking guidance when complexity or decision authority requires it.\n\n - Demonstrated ownership of rehearsals, technical readiness, failover testing, and calm incident response for high-priority productions.\n\n - Ability to lead crews and influence partner teams without reporting authority, with clear boundaries for content, brand, budget, staffing, and engineering decisions.\n\n - Experience working with communications, marketing, brand or creative experience, Workplace, and technical partners on complex events, including sensitive planning and late changes.\n\n - Experience building reusable production frameworks and validated AI workflows, guiding team adoption, and mentoring peers or junior staff with measurable improvements in their capability.\n\n - Experience with multi-space or multi-location productions and sensitive executive events is a plus.\n\n - Experience with systems such as Q-SYS, Dante, Ross, Vizrt, or comparable production platforms is a plus.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
-    "compensation": {
-      "compensationTierSummary": "$240K \u2013 $266K \u2022 Offers Equity",
-      "scrapeableCompensationSalarySummary": "$240K - $266K",
-      "compensationTiers": [
-        {
-          "id": "c852af64-326f-4dbe-8bb2-38169286e661",
-          "tierSummary": "$240K \u2013 $266K \u2022 Offers Equity",
-          "title": null,
-          "additionalInformation": null,
-          "components": [
-            {
-              "id": "a394485b-df7c-404a-9c3c-8e5cb8aa4bc9",
-              "summary": "$240K \u2013 $266K",
-              "compensationType": "Salary",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": 240000,
-              "maxValue": 266000
-            },
-            {
-              "id": "c5e247ba-3224-41ec-a326-2673660e67ec",
-              "summary": "Offers Equity",
-              "compensationType": "EquityCashValue",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": null,
-              "maxValue": null
-            }
-          ]
-        }
-      ],
-      "summaryComponents": [
-        {
-          "compensationType": "Salary",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": 240000,
-          "maxValue": 266000
-        },
-        {
-          "compensationType": "EquityCashValue",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": null,
-          "maxValue": null
         }
       ]
     }
