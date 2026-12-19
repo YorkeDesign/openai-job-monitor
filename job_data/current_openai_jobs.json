@@ -2418,6 +2418,15 @@
           "additionalInformation": null,
           "components": [
             {
+              "id": "5403defa-4b0e-4f66-99e5-d904c04eb689",
+              "summary": "Offers Commission",
+              "compensationType": "Commission",
+              "interval": "1 YEAR",
+              "currencyCode": "USD",
+              "minValue": null,
+              "maxValue": null
+            },
+            {
               "id": "a15ebac0-5309-4261-9f44-b3ff11b5017d",
               "summary": "Offers Equity",
               "compensationType": "EquityCashValue",
@@ -2434,15 +2443,6 @@
               "currencyCode": "USD",
               "minValue": 156600,
               "maxValue": 220500
-            },
-            {
-              "id": "5403defa-4b0e-4f66-99e5-d904c04eb689",
-              "summary": "Offers Commission",
-              "compensationType": "Commission",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": null,
-              "maxValue": null
             }
           ]
         }
@@ -4305,11 +4305,7 @@
           "maxValue": 208000
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T23:15:28.591675",
-    "last_seen": "2026-12-18T23:15:28.591675",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "9747412d-a23d-48ba-bddd-ad1247c360f5",
@@ -19488,100 +19484,6 @@
     }
   },
   {
-    "id": "90cf64cc-4276-433f-bdf0-7cf69309bbd2",
-    "title": "Partner Director, PwC",
-    "department": "Go To Market",
-    "team": "Partnerships",
-    "employmentType": "FullTime",
-    "location": "San Francisco",
-    "shouldDisplayCompensationOnJobPostings": true,
-    "secondaryLocations": [
-      {
-        "location": "New York City",
-        "address": {
-          "postalAddress": {
-            "addressRegion": "New York",
-            "addressCountry": "United States",
-            "addressLocality": "New York"
-          }
-        }
-      },
-      {
-        "location": "Seattle",
-        "address": {
-          "postalAddress": {
-            "addressRegion": "Washington",
-            "addressCountry": "United States",
-            "addressLocality": "Seattle"
-          }
-        }
-      }
-    ],
-    "publishedAt": "2026-08-28T21:48:55.258+00:00",
-    "isListed": true,
-    "isRemote": false,
-    "workplaceType": "OnSite",
-    "address": {
-      "postalAddress": {
-        "addressRegion": "California",
-        "addressCountry": "United States",
-        "addressLocality": "San Francisco"
-      }
-    },
-    "jobUrl": "https://jobs.ashbyhq.com/openai/90cf64cc-4276-433f-bdf0-7cf69309bbd2",
-    "applyUrl": "https://jobs.ashbyhq.com/openai/90cf64cc-4276-433f-bdf0-7cf69309bbd2/application",
-    "descriptionHtml": "<p style=\"min-height:1.5em\"><strong>About the Team</strong></p><p style=\"min-height:1.5em\">OpenAI\u2019s GTM Partnerships team builds a strategic, global partner ecosystem to accelerate customer success, enable responsible enterprise AI adoption, and drive durable growth in support of OpenAI\u2019s mission. We work cross-functionally across Sales, Solutions, Product, Engineering, Security, Legal, Finance, Marketing, Operations, and Customer Success to translate strategic partnerships into measurable outcomes for customers.</p><p style=\"min-height:1.5em\">Global consulting and advisory partners are essential to helping enterprises move from AI strategy to production deployment. PwC brings global reach, deep industry and functional expertise, technology and transformation capabilities, and longstanding relationships with complex and regulated enterprises. This role will lead OpenAI\u2019s global partnership with PwC and create the strategy, operating model, and field motions needed to turn that relationship into repeatable customer and commercial impact.</p><p style=\"min-height:1.5em\"><strong>This role is based in San Francisco, New York City, or Seattle. We use a hybrid work model of three days in the office per week.</strong></p><p style=\"min-height:1.5em\"><strong>About the Role</strong></p><p style=\"min-height:1.5em\">We are hiring a Partner Director, PwC to serve as the single accountable owner of OpenAI\u2019s strategic relationship with PwC globally. You will define the partnership thesis and joint business plan, build executive alignment, activate PwC\u2019s industry, advisory, technology, sales, and delivery organizations, and develop repeatable go-to-market motions that accelerate enterprise AI adoption.</p><p style=\"min-height:1.5em\">This is a strategic and hands-on leadership role. You will move fluidly between senior executive engagement, joint account and opportunity strategy, solution and delivery alignment, field enablement, governance, and day-to-day execution. Success requires a strong understanding of how a large, matrixed professional-services organization operates, commercial discipline, technical fluency, and the ability to align teams without relying on formal authority.</p><p style=\"min-height:1.5em\">The ideal candidate has led a high-impact global alliance with PwC, built measurable pipeline and customer outcomes through partnerships, and knows how to convert company-level strategy into productive field behavior and successful deployments.</p><p style=\"min-height:1.5em\"><strong>In this role, you will:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Own the global PwC relationship, including alliance strategy, executive alignment, joint planning, pipeline growth, customer outcomes, delivery quality, and long-term expansion.</p></li><li><p style=\"min-height:1.5em\">Develop and execute a joint business plan with clear priorities, investments, decision rights, milestones, and measures of success.</p></li><li><p style=\"min-height:1.5em\">Build trusted relationships across PwC\u2019s global and regional leadership, industry and functional practices, alliance teams, client partners, sales organizations, architects, and delivery leaders.</p></li><li><p style=\"min-height:1.5em\">Translate executive commitments into repeatable field motions spanning account mapping, opportunity qualification, co-selling, solution development, technical engagement, delivery handoffs, and escalation.</p></li><li><p style=\"min-height:1.5em\">Shape joint propositions and transformation plays that combine OpenAI products and capabilities with PwC\u2019s industry, advisory, technology, data, security, risk, governance, and delivery strengths.</p></li><li><p style=\"min-height:1.5em\">Lead joint account planning and strategic customer pursuits with PwC and OpenAI field teams, with particular focus on complex and regulated enterprises.</p></li><li><p style=\"min-height:1.5em\">Create a clear engagement model for OpenAI sellers and technical teams, including when to involve PwC, how opportunities are qualified, who owns each step, and how channel conflict is resolved.</p></li><li><p style=\"min-height:1.5em\">Partner with Product, Engineering, Solutions, Security, Legal, Finance, and Commercial teams to support complex customer engagements and remove technical, contractual, compliance, and operational blockers.</p></li><li><p style=\"min-height:1.5em\">Build PwC capability through executive sponsorship, field enablement, technical readiness, reusable solution patterns, and disciplined delivery handoffs.</p></li><li><p style=\"min-height:1.5em\">Establish governance across executive business reviews, pipeline inspection, forecasting, milestone tracking, performance reporting, and escalation management.</p></li><li><p style=\"min-height:1.5em\">Set and monitor partnership KPIs, including qualified pipeline, conversion, production adoption, customer value, partner readiness, delivery quality, and return on OpenAI investment.</p></li><li><p style=\"min-height:1.5em\">Allocate scarce OpenAI resources toward opportunities with the greatest strategic value, commercial potential, customer impact, delivery readiness, and repeatability.</p></li><li><p style=\"min-height:1.5em\">Represent OpenAI in senior partner, customer, and industry engagements with clarity, sound judgment, and strong executive presence.</p></li><li><p style=\"min-height:1.5em\">Build the operating model and team capacity required to scale the PwC alliance over time.</p></li></ul><p style=\"min-height:1.5em\"><strong>You might thrive in this role if you have:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Significant experience leading strategic alliances, GSI or advisory partnerships, ecosystem sales, business development, or enterprise go-to-market programs in AI, cloud, data, SaaS, or enterprise technology.</p></li><li><p style=\"min-height:1.5em\">Direct experience working with PwC and deep familiarity with its organizational model, incentives, decision-making networks, partner economics, industry and functional practices, and enterprise delivery motions.</p></li><li><p style=\"min-height:1.5em\">A proven record of owning a global, multi-year partnership with measurable pipeline, revenue, adoption, deployment, or customer outcomes.</p></li><li><p style=\"min-height:1.5em\">Experience designing and scaling joint operating models across large, matrixed organizations, including governance, account planning, incentives, staffing, delivery handoffs, and escalation.</p></li><li><p style=\"min-height:1.5em\">Demonstrated success shaping and advancing complex C-suite enterprise transformation opportunities from strategy through production deployment.</p></li><li><p style=\"min-height:1.5em\">Strong executive presence and the ability to build credibility with senior PwC and customer leaders while remaining close to operating details.</p></li><li><p style=\"min-height:1.5em\">Commercial judgment and experience prioritizing investments, qualifying opportunities, managing forecasts, and making clear tradeoffs.</p></li><li><p style=\"min-height:1.5em\">Technical fluency across enterprise AI, cloud environments, data platforms, security, governance, risk, and modern application architectures.</p></li><li><p style=\"min-height:1.5em\">Strong cross-functional leadership and the ability to align Sales, Solutions, Product, Engineering, Security, Legal, Finance, Marketing, and Operations without direct authority.</p></li><li><p style=\"min-height:1.5em\">Experience building partner enablement, joint solutions, industry plays, and scalable field engagement models.</p></li><li><p style=\"min-height:1.5em\">Comfort operating in ambiguity and creating structure, accountability, and momentum in a rapidly evolving market.</p></li><li><p style=\"min-height:1.5em\">Excellent written and verbal communication, negotiation, and executive presentation skills.</p></li><li><p style=\"min-height:1.5em\">A builder mindset, high ownership, low ego, and a consistent focus on customer value and responsible AI adoption.</p></li></ul><p style=\"min-height:1.5em\"><strong>What success looks like:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">OpenAI and PwC have a clear global alliance thesis, differentiated joint value proposition, executive governance model, and measurable business plan.</p></li><li><p style=\"min-height:1.5em\">PwC and OpenAI field teams know when and how to engage one another, and qualified opportunities progress through a consistent co-sell and delivery motion.</p></li><li><p style=\"min-height:1.5em\">The partnership produces strategically aligned pipeline and converts priority opportunities into secure, successful production deployments with demonstrable customer value.</p></li><li><p style=\"min-height:1.5em\">Joint solution patterns and industry plays become repeatable rather than remaining bespoke.</p></li><li><p style=\"min-height:1.5em\">OpenAI resources are allocated transparently toward the highest-impact opportunities.</p></li><li><p style=\"min-height:1.5em\">PwC teams demonstrate growing readiness and accountability across selling, architecture, implementation, and customer success.</p></li><li><p style=\"min-height:1.5em\">The alliance earns sustained executive sponsorship and delivers measurable year-over-year growth.</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>About OpenAI</strong></p><p style=\"min-height:1.5em\">OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0</p><p style=\"min-height:1.5em\">We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. </p><p style=\"min-height:1.5em\">For additional information, please see <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://cdn.openai.com/policies/eeo-policy-statement.pdf\"><u>OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement</u></a>.</p><p style=\"min-height:1.5em\">Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.</p><p style=\"min-height:1.5em\">To notify OpenAI that you believe this job posting is non-compliant, please submit a report through <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://form.asana.com/?d=57018692298241&amp;k=5MqR40fZd7jlxVUh5J-UeA\">this form</a>. No response will be provided to inquiries unrelated to job posting compliance.</p><p style=\"min-height:1.5em\">We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&amp;d=57018692298241\"><u>link</u></a>.</p><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"c-link\" href=\"https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\">OpenAI Global Applicant Privacy Policy</a></p><p style=\"min-height:1.5em\">At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.</p>",
-    "descriptionPlain": "About the Team\n\nOpenAI\u2019s GTM Partnerships team builds a strategic, global partner ecosystem to accelerate customer success, enable responsible enterprise AI adoption, and drive durable growth in support of OpenAI\u2019s mission. We work cross-functionally across Sales, Solutions, Product, Engineering, Security, Legal, Finance, Marketing, Operations, and Customer Success to translate strategic partnerships into measurable outcomes for customers.\n\nGlobal consulting and advisory partners are essential to helping enterprises move from AI strategy to production deployment. PwC brings global reach, deep industry and functional expertise, technology and transformation capabilities, and longstanding relationships with complex and regulated enterprises. This role will lead OpenAI\u2019s global partnership with PwC and create the strategy, operating model, and field motions needed to turn that relationship into repeatable customer and commercial impact.\n\nThis role is based in San Francisco, New York City, or Seattle. We use a hybrid work model of three days in the office per week.\n\nAbout the Role\n\nWe are hiring a Partner Director, PwC to serve as the single accountable owner of OpenAI\u2019s strategic relationship with PwC globally. You will define the partnership thesis and joint business plan, build executive alignment, activate PwC\u2019s industry, advisory, technology, sales, and delivery organizations, and develop repeatable go-to-market motions that accelerate enterprise AI adoption.\n\nThis is a strategic and hands-on leadership role. You will move fluidly between senior executive engagement, joint account and opportunity strategy, solution and delivery alignment, field enablement, governance, and day-to-day execution. Success requires a strong understanding of how a large, matrixed professional-services organization operates, commercial discipline, technical fluency, and the ability to align teams without relying on formal authority.\n\nThe ideal candidate has led a high-impact global alliance with PwC, built measurable pipeline and customer outcomes through partnerships, and knows how to convert company-level strategy into productive field behavior and successful deployments.\n\nIn this role, you will:\n\n - Own the global PwC relationship, including alliance strategy, executive alignment, joint planning, pipeline growth, customer outcomes, delivery quality, and long-term expansion.\n\n - Develop and execute a joint business plan with clear priorities, investments, decision rights, milestones, and measures of success.\n\n - Build trusted relationships across PwC\u2019s global and regional leadership, industry and functional practices, alliance teams, client partners, sales organizations, architects, and delivery leaders.\n\n - Translate executive commitments into repeatable field motions spanning account mapping, opportunity qualification, co-selling, solution development, technical engagement, delivery handoffs, and escalation.\n\n - Shape joint propositions and transformation plays that combine OpenAI products and capabilities with PwC\u2019s industry, advisory, technology, data, security, risk, governance, and delivery strengths.\n\n - Lead joint account planning and strategic customer pursuits with PwC and OpenAI field teams, with particular focus on complex and regulated enterprises.\n\n - Create a clear engagement model for OpenAI sellers and technical teams, including when to involve PwC, how opportunities are qualified, who owns each step, and how channel conflict is resolved.\n\n - Partner with Product, Engineering, Solutions, Security, Legal, Finance, and Commercial teams to support complex customer engagements and remove technical, contractual, compliance, and operational blockers.\n\n - Build PwC capability through executive sponsorship, field enablement, technical readiness, reusable solution patterns, and disciplined delivery handoffs.\n\n - Establish governance across executive business reviews, pipeline inspection, forecasting, milestone tracking, performance reporting, and escalation management.\n\n - Set and monitor partnership KPIs, including qualified pipeline, conversion, production adoption, customer value, partner readiness, delivery quality, and return on OpenAI investment.\n\n - Allocate scarce OpenAI resources toward opportunities with the greatest strategic value, commercial potential, customer impact, delivery readiness, and repeatability.\n\n - Represent OpenAI in senior partner, customer, and industry engagements with clarity, sound judgment, and strong executive presence.\n\n - Build the operating model and team capacity required to scale the PwC alliance over time.\n\nYou might thrive in this role if you have:\n\n - Significant experience leading strategic alliances, GSI or advisory partnerships, ecosystem sales, business development, or enterprise go-to-market programs in AI, cloud, data, SaaS, or enterprise technology.\n\n - Direct experience working with PwC and deep familiarity with its organizational model, incentives, decision-making networks, partner economics, industry and functional practices, and enterprise delivery motions.\n\n - A proven record of owning a global, multi-year partnership with measurable pipeline, revenue, adoption, deployment, or customer outcomes.\n\n - Experience designing and scaling joint operating models across large, matrixed organizations, including governance, account planning, incentives, staffing, delivery handoffs, and escalation.\n\n - Demonstrated success shaping and advancing complex C-suite enterprise transformation opportunities from strategy through production deployment.\n\n - Strong executive presence and the ability to build credibility with senior PwC and customer leaders while remaining close to operating details.\n\n - Commercial judgment and experience prioritizing investments, qualifying opportunities, managing forecasts, and making clear tradeoffs.\n\n - Technical fluency across enterprise AI, cloud environments, data platforms, security, governance, risk, and modern application architectures.\n\n - Strong cross-functional leadership and the ability to align Sales, Solutions, Product, Engineering, Security, Legal, Finance, Marketing, and Operations without direct authority.\n\n - Experience building partner enablement, joint solutions, industry plays, and scalable field engagement models.\n\n - Comfort operating in ambiguity and creating structure, accountability, and momentum in a rapidly evolving market.\n\n - Excellent written and verbal communication, negotiation, and executive presentation skills.\n\n - A builder mindset, high ownership, low ego, and a consistent focus on customer value and responsible AI adoption.\n\nWhat success looks like:\n\n - OpenAI and PwC have a clear global alliance thesis, differentiated joint value proposition, executive governance model, and measurable business plan.\n\n - PwC and OpenAI field teams know when and how to engage one another, and qualified opportunities progress through a consistent co-sell and delivery motion.\n\n - The partnership produces strategically aligned pipeline and converts priority opportunities into secure, successful production deployments with demonstrable customer value.\n\n - Joint solution patterns and industry plays become repeatable rather than remaining bespoke.\n\n - OpenAI resources are allocated transparently toward the highest-impact opportunities.\n\n - PwC teams demonstrate growing readiness and accountability across selling, architecture, implementation, and customer success.\n\n - The alliance earns sustained executive sponsorship and delivers measurable year-over-year growth.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
-    "compensation": {
-      "compensationTierSummary": "$380K \u2013 $420K \u2022 Offers Equity",
-      "scrapeableCompensationSalarySummary": "$380K - $420K",
-      "compensationTiers": [
-        {
-          "id": "f673b51b-5d3b-4ec1-947b-99d914e8d5e8",
-          "tierSummary": "Estimated Annual Salary $380K \u2013 $420K \u2022 Offers Equity",
-          "title": null,
-          "additionalInformation": null,
-          "components": [
-            {
-              "id": "38db7ef8-7db4-4845-937d-e51e22c9e05a",
-              "summary": "Estimated Annual Salary $380K \u2013 $420K",
-              "compensationType": "Salary",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": 380000,
-              "maxValue": 420000
-            },
-            {
-              "id": "08e127a8-2c7f-4e17-9536-76adecc40634",
-              "summary": "Offers Equity",
-              "compensationType": "EquityCashValue",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": null,
-              "maxValue": null
-            }
-          ]
-        }
-      ],
-      "summaryComponents": [
-        {
-          "compensationType": "Salary",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": 380000,
-          "maxValue": 420000
-        },
-        {
-          "compensationType": "EquityCashValue",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": null,
-          "maxValue": null
-        }
-      ]
-    }
-  },
-  {
     "id": "d33eec12-e0c3-48a0-bb54-35d1e7aa9ee1",
     "title": "Hardware Engineer, Test",
     "department": "Scaling",
@@ -21120,11 +21022,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T23:15:28.591675",
-    "last_seen": "2026-12-18T23:15:28.591675",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "58c28108-5bc6-449d-8461-9274f5abd7e6",
@@ -21711,90 +21609,6 @@
     }
   },
   {
-    "id": "98f65aa5-0f19-4942-9296-63382883dc55",
-    "title": "Site Selection Lead",
-    "department": "Scaling",
-    "team": "Datacenter Design",
-    "employmentType": "FullTime",
-    "location": "San Francisco",
-    "shouldDisplayCompensationOnJobPostings": true,
-    "secondaryLocations": [
-      {
-        "location": "Seattle",
-        "address": {
-          "postalAddress": {
-            "addressRegion": "Washington",
-            "addressCountry": "United States",
-            "addressLocality": "Seattle"
-          }
-        }
-      }
-    ],
-    "publishedAt": "2026-12-04T00:32:42.324+00:00",
-    "isListed": true,
-    "isRemote": true,
-    "workplaceType": "Hybrid",
-    "address": {
-      "postalAddress": {
-        "addressRegion": "California",
-        "addressCountry": "United States",
-        "addressLocality": "San Francisco"
-      }
-    },
-    "jobUrl": "https://jobs.ashbyhq.com/openai/98f65aa5-0f19-4942-9296-63382883dc55",
-    "applyUrl": "https://jobs.ashbyhq.com/openai/98f65aa5-0f19-4942-9296-63382883dc55/application",
-    "descriptionHtml": "<p style=\"min-height:1.5em\"><strong>About the Team</strong></p><p style=\"min-height:1.5em\">OpenAI is building the world\u2019s most advanced AI infrastructure ecosystem. The Site Readiness &amp; Development team owns the upstream diligence and development work required to convert powered-land opportunities into executable infrastructure options.</p><p style=\"min-height:1.5em\"><strong>About the Role</strong></p><p style=\"min-height:1.5em\">The Site Selection Lead sets the site-selection strategy for powered-land and greenfield/brownfield opportunities. This role defines, with cross-functional partners, what makes a site attractive, executable, and scalable, then turns that shared rubric into portfolio choices and deployment plans.</p><p style=\"min-height:1.5em\"><strong>Key Responsibilities</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Own the site-selection strategy across priority geographies, including market maps, pipeline segmentation, source refreshes, live-location tracking, and portfolio prioritization.</p></li><li><p style=\"min-height:1.5em\">Convene Power, Land, Development, Engineering, Construction, Environmental, Community, Commercial, Legal, and Finance partners to define the shared rubric for a high-quality site.</p></li><li><p style=\"min-height:1.5em\">Translate that rubric into clear screening criteria across power readiness, land control, timing, scale, cost, community risk, environmental constraints, AHJ path, budget, schedule, and counterparty credibility.</p></li><li><p style=\"min-height:1.5em\">Orchestrate Commercial, Legal, Finance, Power, and Development teams to shape exclusivity, initial terms, site-control strategy, funding assumptions, and the path to deployment before deeper commitment.</p></li><li><p style=\"min-height:1.5em\">Build a deployment plan for top candidates that identifies capacity, sequencing, capital implications, critical-path approvals, risks, owners, and stage-gate decisions.</p></li><li><p style=\"min-height:1.5em\">Lead conceptual site planning and test-fit screening using boundaries, map layers, buildings, substations, roads, parking, laydown, stormwater, utility corridors, acreage, and estimated load.</p></li><li><p style=\"min-height:1.5em\">Maintain a single decision-support view of pipeline stage, site health, power readiness, finance review, maps, project evidence, outstanding source data, owners, deadlines, and escalations.</p></li><li><p style=\"min-height:1.5em\">Present executive-ready advance, defer, or stop recommendations with clear trade-offs, resource asks, and next steps; hand qualified sites to the Development Lead with a complete screening record.</p></li></ul><p style=\"min-height:1.5em\"><strong>Qualifications</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">6+ years in site selection, infrastructure development, data center development, energy development, commercial real estate, or a related field.</p></li><li><p style=\"min-height:1.5em\">Strong strategic judgment on market intelligence, portfolio construction, site viability, counterparty credibility, and prioritization.</p></li><li><p style=\"min-height:1.5em\">Demonstrated ability to lead cross-functional organizations through ambiguous decisions and align technical, commercial, legal, and finance stakeholders.</p></li><li><p style=\"min-height:1.5em\">Commercial and financial fluency sufficient to connect site quality, deal terms, capital implications, schedule, and deployment risk.</p></li><li><p style=\"min-height:1.5em\">Experience building site funnels, screening frameworks, mapping or test-fit workflows, dashboards, and executive decision materials.</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>About OpenAI</strong></p><p style=\"min-height:1.5em\">OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0</p><p style=\"min-height:1.5em\">We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. </p><p style=\"min-height:1.5em\">For additional information, please see <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://cdn.openai.com/policies/eeo-policy-statement.pdf\"><u>OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement</u></a>.</p><p style=\"min-height:1.5em\">Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.</p><p style=\"min-height:1.5em\">To notify OpenAI that you believe this job posting is non-compliant, please submit a report through <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://form.asana.com/?d=57018692298241&amp;k=5MqR40fZd7jlxVUh5J-UeA\">this form</a>. No response will be provided to inquiries unrelated to job posting compliance.</p><p style=\"min-height:1.5em\">We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&amp;d=57018692298241\"><u>link</u></a>.</p><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"c-link\" href=\"https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\">OpenAI Global Applicant Privacy Policy</a></p><p style=\"min-height:1.5em\">At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.</p>",
-    "descriptionPlain": "About the Team\n\nOpenAI is building the world\u2019s most advanced AI infrastructure ecosystem. The Site Readiness & Development team owns the upstream diligence and development work required to convert powered-land opportunities into executable infrastructure options.\n\nAbout the Role\n\nThe Site Selection Lead sets the site-selection strategy for powered-land and greenfield/brownfield opportunities. This role defines, with cross-functional partners, what makes a site attractive, executable, and scalable, then turns that shared rubric into portfolio choices and deployment plans.\n\nKey Responsibilities\n\n - Own the site-selection strategy across priority geographies, including market maps, pipeline segmentation, source refreshes, live-location tracking, and portfolio prioritization.\n\n - Convene Power, Land, Development, Engineering, Construction, Environmental, Community, Commercial, Legal, and Finance partners to define the shared rubric for a high-quality site.\n\n - Translate that rubric into clear screening criteria across power readiness, land control, timing, scale, cost, community risk, environmental constraints, AHJ path, budget, schedule, and counterparty credibility.\n\n - Orchestrate Commercial, Legal, Finance, Power, and Development teams to shape exclusivity, initial terms, site-control strategy, funding assumptions, and the path to deployment before deeper commitment.\n\n - Build a deployment plan for top candidates that identifies capacity, sequencing, capital implications, critical-path approvals, risks, owners, and stage-gate decisions.\n\n - Lead conceptual site planning and test-fit screening using boundaries, map layers, buildings, substations, roads, parking, laydown, stormwater, utility corridors, acreage, and estimated load.\n\n - Maintain a single decision-support view of pipeline stage, site health, power readiness, finance review, maps, project evidence, outstanding source data, owners, deadlines, and escalations.\n\n - Present executive-ready advance, defer, or stop recommendations with clear trade-offs, resource asks, and next steps; hand qualified sites to the Development Lead with a complete screening record.\n\nQualifications\n\n - 6+ years in site selection, infrastructure development, data center development, energy development, commercial real estate, or a related field.\n\n - Strong strategic judgment on market intelligence, portfolio construction, site viability, counterparty credibility, and prioritization.\n\n - Demonstrated ability to lead cross-functional organizations through ambiguous decisions and align technical, commercial, legal, and finance stakeholders.\n\n - Commercial and financial fluency sufficient to connect site quality, deal terms, capital implications, schedule, and deployment risk.\n\n - Experience building site funnels, screening frameworks, mapping or test-fit workflows, dashboards, and executive decision materials.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
-    "compensation": {
-      "compensationTierSummary": "$223K \u2013 $385K \u2022 Offers Equity",
-      "scrapeableCompensationSalarySummary": "$223K - $385K",
-      "compensationTiers": [
-        {
-          "id": "6c3752a5-61c1-4553-bb99-54197edfc547",
-          "tierSummary": "$223K \u2013 $385K \u2022 Offers Equity",
-          "title": null,
-          "additionalInformation": null,
-          "components": [
-            {
-              "id": "2641542b-2a5b-4a79-9ced-046330e90972",
-              "summary": "Offers Equity",
-              "compensationType": "EquityCashValue",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": null,
-              "maxValue": null
-            },
-            {
-              "id": "2068e9cc-beb9-44fc-8490-5dddc6be68c5",
-              "summary": "$223K \u2013 $385K",
-              "compensationType": "Salary",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": 223000,
-              "maxValue": 385000
-            }
-          ]
-        }
-      ],
-      "summaryComponents": [
-        {
-          "compensationType": "EquityCashValue",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": null,
-          "maxValue": null
-        },
-        {
-          "compensationType": "Salary",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": 223000,
-          "maxValue": 385000
-        }
-      ]
-    }
-  },
-  {
     "id": "2b03dcd0-e75e-4212-ab2e-f00e024049af",
     "title": "Strategic Sourcing Manager \u2013 ASICs",
     "department": "Scaling",
@@ -21865,11 +21679,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T23:15:28.591675",
-    "last_seen": "2026-12-18T23:15:28.591675",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "bd2b8228-bb0f-42e0-94bd-c853cdd56140",
@@ -26471,11 +26281,7 @@
           "maxValue": 423000
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T23:15:28.591675",
-    "last_seen": "2026-12-18T23:15:28.591675",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "848c5e55-422c-4797-add4-22e0e6511a47",
@@ -28791,11 +28597,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T23:15:28.591675",
-    "last_seen": "2026-12-18T23:15:28.591675",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "5dce6671-9aa8-4c49-b263-b175a2a927f8",
@@ -33336,11 +33138,7 @@
           "maxValue": 300000
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T23:15:28.591675",
-    "last_seen": "2026-12-18T23:15:28.591675",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "a00fce27-16ef-47f0-a584-a1ea37adbc96",
@@ -40557,46 +40355,46 @@
       "scrapeableCompensationSalarySummary": "$216K - $240K",
       "compensationTiers": [
         {
-          "id": "44647c02-c571-4970-90d7-24dc8efa6252",
+          "id": "4292e120-a638-4b2b-add9-004a3e7dd8f5",
           "tierSummary": "$216K \u2013 $240K \u2022 Offers Equity",
           "title": null,
           "additionalInformation": null,
           "components": [
             {
-              "id": "d4d858c3-e3ff-4e0c-98a4-f31fdfd3b5d3",
-              "summary": "Offers Equity",
-              "compensationType": "EquityCashValue",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": null,
-              "maxValue": null
-            },
-            {
-              "id": "7f98c50b-2c69-463f-835a-846ea9bfd87f",
+              "id": "43a1cc76-b3b7-44ad-b07c-7c160c725b7a",
               "summary": "$216K \u2013 $240K",
               "compensationType": "Salary",
               "interval": "1 YEAR",
               "currencyCode": "USD",
               "minValue": 216000,
               "maxValue": 240000
+            },
+            {
+              "id": "1a637eef-c1ea-438d-aabb-8afc2c1cc717",
+              "summary": "Offers Equity",
+              "compensationType": "EquityCashValue",
+              "interval": "1 YEAR",
+              "currencyCode": "USD",
+              "minValue": null,
+              "maxValue": null
             }
           ]
         }
       ],
       "summaryComponents": [
         {
-          "compensationType": "EquityCashValue",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": null,
-          "maxValue": null
-        },
-        {
           "compensationType": "Salary",
           "interval": "1 YEAR",
           "currencyCode": "USD",
           "minValue": 216000,
           "maxValue": 240000
+        },
+        {
+          "compensationType": "EquityCashValue",
+          "interval": "1 YEAR",
+          "currencyCode": "USD",
+          "minValue": null,
+          "maxValue": null
         }
       ]
     }
@@ -44060,79 +43858,6 @@
     }
   },
   {
-    "id": "366523fa-d193-468d-8126-71c207694559",
-    "title": "Talent Operations Automation Lead",
-    "department": "People",
-    "team": "Human Resources",
-    "employmentType": "FullTime",
-    "location": "San Francisco",
-    "shouldDisplayCompensationOnJobPostings": true,
-    "secondaryLocations": [],
-    "publishedAt": "2026-12-10T05:35:13.924+00:00",
-    "isListed": true,
-    "isRemote": true,
-    "workplaceType": "Hybrid",
-    "address": {
-      "postalAddress": {
-        "addressRegion": "California",
-        "addressCountry": "United States",
-        "addressLocality": "San Francisco"
-      }
-    },
-    "jobUrl": "https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559",
-    "applyUrl": "https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559/application",
-    "descriptionHtml": "<h2><strong>About the Team</strong></h2><p style=\"min-height:1.5em\">OpenAI\u2019s People team hires, engages, and retains world-class talent to safely build and deploy AGI that benefits all of humanity.</p><p style=\"min-height:1.5em\">Our team brings together People Science and Analytics and HR Ops. We study how people work, how teams grow, and how AI is changing both. We publish research and build tools that help leaders make evidence-based talent decisions. We also run the processes employees and managers rely on, from onboarding to internal transfers, and use what we learn to simplify and scale that work.</p><h2><strong>About the Role</strong></h2><p style=\"min-height:1.5em\">We\u2019re looking for a hands-on operations specialist and builder to redesign the work our Talent teams do every day. You\u2019ll sit alongside the people doing the work and build better ways to get it done.</p><h2><strong>In this role, you will:</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Work closely with HRBP and HR Ops teams to identify where manual effort, delays, and errors are most costly. Prioritize improvements by the experience they\u2019ll improve.</p></li><li><p style=\"min-height:1.5em\">Redesign workflows from request to resolution. Remove redundant steps, clarify who makes each decision, and define how exceptions get handled.</p></li><li><p style=\"min-height:1.5em\">Build and maintain data pipelines as needed that connect HR systems through APIs. Write automated checks to catch missing records, duplicate requests, and changes that fail to reach downstream systems.</p></li><li><p style=\"min-height:1.5em\">Write and test code to automate routine HR tasks, using AI where it improves on a simpler approach. Decide when a simple rule works best and where human judgment is essential.</p></li><li><p style=\"min-height:1.5em\">Pilot changes with the people who will use them. Check permissions and data quality, test unusual cases, and retire the old process once the new one works.</p></li><li><p style=\"min-height:1.5em\">Design experiments or phased rollouts to measure whether a new workflow reduces turnaround time, manual effort, and rework without increasing errors. Use the results to decide what to scale or change.</p></li></ul><h2><strong>You might thrive in this role if you:</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Have rebuilt complex People workflows and can show what you personally built, what changed for users, and how you measured the difference.</p></li><li><p style=\"min-height:1.5em\">Are highly proficient in SQL and either Python or R. You can turn messy data from multiple systems into reliable, documented datasets that others can reproduce and use.</p></li><li><p style=\"min-height:1.5em\">Have built automated tests and monitoring for live workflows. You can evaluate an AI tool against human-reviewed examples, identify which cases it gets wrong, and set thresholds for human review.</p></li><li><p style=\"min-height:1.5em\">Are familiar with HR information systems such as Workday, including effective dates, approval rules, permissions, and downstream data dependencies.</p></li><li><p style=\"min-height:1.5em\">Think in systems and build creatively. You can spot when several teams are solving the same problem and design a common approach that handles legitimate differences.</p></li><li><p style=\"min-height:1.5em\">Have handled sensitive employee data and know how to limit what each workflow collects, stores, and shares.</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>About OpenAI</strong></p><p style=\"min-height:1.5em\">OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0</p><p style=\"min-height:1.5em\">We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. </p><p style=\"min-height:1.5em\">For additional information, please see <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://cdn.openai.com/policies/eeo-policy-statement.pdf\"><u>OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement</u></a>.</p><p style=\"min-height:1.5em\">Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.</p><p style=\"min-height:1.5em\">To notify OpenAI that you believe this job posting is non-compliant, please submit a report through <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://form.asana.com/?d=57018692298241&amp;k=5MqR40fZd7jlxVUh5J-UeA\">this form</a>. No response will be provided to inquiries unrelated to job posting compliance.</p><p style=\"min-height:1.5em\">We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&amp;d=57018692298241\"><u>link</u></a>.</p><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"c-link\" href=\"https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\">OpenAI Global Applicant Privacy Policy</a></p><p style=\"min-height:1.5em\">At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.</p>",
-    "descriptionPlain": "ABOUT THE TEAM\n\nOpenAI\u2019s People team hires, engages, and retains world-class talent to safely build and deploy AGI that benefits all of humanity.\n\nOur team brings together People Science and Analytics and HR Ops. We study how people work, how teams grow, and how AI is changing both. We publish research and build tools that help leaders make evidence-based talent decisions. We also run the processes employees and managers rely on, from onboarding to internal transfers, and use what we learn to simplify and scale that work.\n\n\nABOUT THE ROLE\n\nWe\u2019re looking for a hands-on operations specialist and builder to redesign the work our Talent teams do every day. You\u2019ll sit alongside the people doing the work and build better ways to get it done.\n\n\nIN THIS ROLE, YOU WILL:\n\n - Work closely with HRBP and HR Ops teams to identify where manual effort, delays, and errors are most costly. Prioritize improvements by the experience they\u2019ll improve.\n\n - Redesign workflows from request to resolution. Remove redundant steps, clarify who makes each decision, and define how exceptions get handled.\n\n - Build and maintain data pipelines as needed that connect HR systems through APIs. Write automated checks to catch missing records, duplicate requests, and changes that fail to reach downstream systems.\n\n - Write and test code to automate routine HR tasks, using AI where it improves on a simpler approach. Decide when a simple rule works best and where human judgment is essential.\n\n - Pilot changes with the people who will use them. Check permissions and data quality, test unusual cases, and retire the old process once the new one works.\n\n - Design experiments or phased rollouts to measure whether a new workflow reduces turnaround time, manual effort, and rework without increasing errors. Use the results to decide what to scale or change.\n\n\nYOU MIGHT THRIVE IN THIS ROLE IF YOU:\n\n - Have rebuilt complex People workflows and can show what you personally built, what changed for users, and how you measured the difference.\n\n - Are highly proficient in SQL and either Python or R. You can turn messy data from multiple systems into reliable, documented datasets that others can reproduce and use.\n\n - Have built automated tests and monitoring for live workflows. You can evaluate an AI tool against human-reviewed examples, identify which cases it gets wrong, and set thresholds for human review.\n\n - Are familiar with HR information systems such as Workday, including effective dates, approval rules, permissions, and downstream data dependencies.\n\n - Think in systems and build creatively. You can spot when several teams are solving the same problem and design a common approach that handles legitimate differences.\n\n - Have handled sensitive employee data and know how to limit what each workflow collects, stores, and shares.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
-    "compensation": {
-      "compensationTierSummary": "$200K \u2013 $260K \u2022 Offers Equity",
-      "scrapeableCompensationSalarySummary": "$200K - $260K",
-      "compensationTiers": [
-        {
-          "id": "1c9d20dd-3161-4f09-80ef-be14f0fefe33",
-          "tierSummary": "$200K \u2013 $260K \u2022 Offers Equity",
-          "title": null,
-          "additionalInformation": null,
-          "components": [
-            {
-              "id": "fc6294b2-ec83-4ae8-a74e-edf73718b915",
-              "summary": "Offers Equity",
-              "compensationType": "EquityCashValue",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": null,
-              "maxValue": null
-            },
-            {
-              "id": "5826c4e3-5a92-46fa-b199-de27b44472d5",
-              "summary": "$200K \u2013 $260K",
-              "compensationType": "Salary",
-              "interval": "1 YEAR",
-              "currencyCode": "USD",
-              "minValue": 200000,
-              "maxValue": 260000
-            }
-          ]
-        }
-      ],
-      "summaryComponents": [
-        {
-          "compensationType": "EquityCashValue",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": null,
-          "maxValue": null
-        },
-        {
-          "compensationType": "Salary",
-          "interval": "1 YEAR",
-          "currencyCode": "USD",
-          "minValue": 200000,
-          "maxValue": 260000
-        }
-      ]
-    }
-  },
-  {
     "id": "e0064896-6918-4b6c-8e85-13f13fecbde8",
     "title": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
     "department": "Forward Deployed Engineering",
@@ -44546,11 +44271,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T23:15:28.591675",
-    "last_seen": "2026-12-18T23:15:28.591675",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "9a625bed-2432-43c2-a31e-05e862633819",
@@ -44696,10 +44417,83 @@
           "maxValue": null
         }
       ]
+    }
+  },
+  {
+    "id": "042f6744-51b0-49fa-b24f-c3c796f54dee",
+    "title": "Executive Recruiter, AMER",
+    "department": "People",
+    "team": "Recruiting",
+    "employmentType": "FullTime",
+    "location": "San Francisco",
+    "shouldDisplayCompensationOnJobPostings": true,
+    "secondaryLocations": [],
+    "publishedAt": "2026-12-19T00:37:00.919+00:00",
+    "isListed": true,
+    "isRemote": true,
+    "workplaceType": "Hybrid",
+    "address": {
+      "postalAddress": {
+        "addressRegion": "California",
+        "addressCountry": "United States",
+        "addressLocality": "San Francisco"
+      }
+    },
+    "jobUrl": "https://jobs.ashbyhq.com/openai/042f6744-51b0-49fa-b24f-c3c796f54dee",
+    "applyUrl": "https://jobs.ashbyhq.com/openai/042f6744-51b0-49fa-b24f-c3c796f54dee/application",
+    "descriptionHtml": "<p style=\"min-height:1.5em\"><strong>About the Role</strong></p><p style=\"min-height:1.5em\">We\u2019re looking for an Executive Recruiter to lead senior-level searches across OpenAI\u2019s Go-to-Market, Strategy, and G&amp;A teams in the Americas.</p><p style=\"min-height:1.5em\">You\u2019ll work directly with senior leaders to define what each hire needs to accomplish. You\u2019ll bring a clear point of view on the talent market, challenge assumptions about the profile, and help leaders agree on whom to hire.</p><p style=\"min-height:1.5em\">Alongside executive searches, you\u2019ll identify and engage people whose expertise could have an outsized impact on OpenAI\u2019s priorities, including senior individual contributors who don\u2019t lead large teams.</p><p style=\"min-height:1.5em\">You\u2019ll typically partner with an executive sourcer and be ready to run a full search independently when needed.</p><p style=\"min-height:1.5em\">San Francisco is our preferred location. We\u2019ll also consider candidates based in other OpenAI hubs who can travel to San Francisco occasionally.</p><p style=\"min-height:1.5em\"><strong>In this role, you will:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Lead executive searches from intake through close for Go-to-Market, Strategy, Finance, and other G&amp;A teams.</p></li><li><p style=\"min-height:1.5em\">Advise hiring leaders on how to scope each role, agree on the experience that matters most, and adjust the search when market evidence points in a different direction.</p></li><li><p style=\"min-height:1.5em\">Map how other companies structure their teams and identify leaders who have taken on challenges similar to the ones our teams face.</p></li><li><p style=\"min-height:1.5em\">Build relationships with senior leaders across these functions before a search opens, including those who aren\u2019t actively looking for a new role.</p></li><li><p style=\"min-height:1.5em\">Assess candidates across functional capability, operating style, domain expertise, values alignment, and ability to thrive in OpenAI\u2019s environment.</p></li><li><p style=\"min-height:1.5em\">Deliver a high-quality candidate experience marked by clarity, professionalism, responsiveness, and thoughtful engagement.</p></li><li><p style=\"min-height:1.5em\">Partner with recruiting coordinators, recruiting operations, and cross-functional teams to ensure searches are well-run from kickoff through close.</p></li><li><p style=\"min-height:1.5em\">Operate effectively in a fast-moving environment where priorities, organizational needs, and hiring strategies may evolve quickly.</p></li></ul><p style=\"min-height:1.5em\"><strong>You might thrive in this role if you have:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">10+ years of recruiting experience, including in-house executive recruiting.</p></li><li><p style=\"min-height:1.5em\">A track record of personally leading and closing searches at the Senior Director level and above in Go-to-Market, Strategy, or G&amp;A, especially Finance.</p></li><li><p style=\"min-height:1.5em\">The ability to challenge an executive\u2019s assumptions, make a recommendation grounded in market evidence, and bring senior stakeholders to a decision.</p></li><li><p style=\"min-height:1.5em\">Excellent communication, advisory, and stakeholder management skills.</p></li><li><p style=\"min-height:1.5em\">High judgment, professionalism, and discretion when handling sensitive or strategic searches.</p></li><li><p style=\"min-height:1.5em\">Strong organizational skills and the ability to manage multiple complex searches simultaneously across time zones and geographies.</p></li><li><p style=\"min-height:1.5em\">A proactive, resourceful approach and comfort working through ambiguity.</p></li><li><p style=\"min-height:1.5em\">Familiarity with employment markets, hiring practices, and talent landscapes across key markets in the Americas.</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>About OpenAI</strong></p><p style=\"min-height:1.5em\">OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0</p><p style=\"min-height:1.5em\">We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. </p><p style=\"min-height:1.5em\">For additional information, please see <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://cdn.openai.com/policies/eeo-policy-statement.pdf\"><u>OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement</u></a>.</p><p style=\"min-height:1.5em\">Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.</p><p style=\"min-height:1.5em\">To notify OpenAI that you believe this job posting is non-compliant, please submit a report through <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://form.asana.com/?d=57018692298241&amp;k=5MqR40fZd7jlxVUh5J-UeA\">this form</a>. No response will be provided to inquiries unrelated to job posting compliance.</p><p style=\"min-height:1.5em\">We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link c-link--underline\" href=\"https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&amp;d=57018692298241\"><u>link</u></a>.</p><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"c-link\" href=\"https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\">OpenAI Global Applicant Privacy Policy</a></p><p style=\"min-height:1.5em\">At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.</p>",
+    "descriptionPlain": "About the Role\n\nWe\u2019re looking for an Executive Recruiter to lead senior-level searches across OpenAI\u2019s Go-to-Market, Strategy, and G&A teams in the Americas.\n\nYou\u2019ll work directly with senior leaders to define what each hire needs to accomplish. You\u2019ll bring a clear point of view on the talent market, challenge assumptions about the profile, and help leaders agree on whom to hire.\n\nAlongside executive searches, you\u2019ll identify and engage people whose expertise could have an outsized impact on OpenAI\u2019s priorities, including senior individual contributors who don\u2019t lead large teams.\n\nYou\u2019ll typically partner with an executive sourcer and be ready to run a full search independently when needed.\n\nSan Francisco is our preferred location. We\u2019ll also consider candidates based in other OpenAI hubs who can travel to San Francisco occasionally.\n\nIn this role, you will:\n\n - Lead executive searches from intake through close for Go-to-Market, Strategy, Finance, and other G&A teams.\n\n - Advise hiring leaders on how to scope each role, agree on the experience that matters most, and adjust the search when market evidence points in a different direction.\n\n - Map how other companies structure their teams and identify leaders who have taken on challenges similar to the ones our teams face.\n\n - Build relationships with senior leaders across these functions before a search opens, including those who aren\u2019t actively looking for a new role.\n\n - Assess candidates across functional capability, operating style, domain expertise, values alignment, and ability to thrive in OpenAI\u2019s environment.\n\n - Deliver a high-quality candidate experience marked by clarity, professionalism, responsiveness, and thoughtful engagement.\n\n - Partner with recruiting coordinators, recruiting operations, and cross-functional teams to ensure searches are well-run from kickoff through close.\n\n - Operate effectively in a fast-moving environment where priorities, organizational needs, and hiring strategies may evolve quickly.\n\nYou might thrive in this role if you have:\n\n - 10+ years of recruiting experience, including in-house executive recruiting.\n\n - A track record of personally leading and closing searches at the Senior Director level and above in Go-to-Market, Strategy, or G&A, especially Finance.\n\n - The ability to challenge an executive\u2019s assumptions, make a recommendation grounded in market evidence, and bring senior stakeholders to a decision.\n\n - Excellent communication, advisory, and stakeholder management skills.\n\n - High judgment, professionalism, and discretion when handling sensitive or strategic searches.\n\n - Strong organizational skills and the ability to manage multiple complex searches simultaneously across time zones and geographies.\n\n - A proactive, resourceful approach and comfort working through ambiguity.\n\n - Familiarity with employment markets, hiring practices, and talent landscapes across key markets in the Americas.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
+    "compensation": {
+      "compensationTierSummary": "$216K \u2013 $295K \u2022 Offers Equity",
+      "scrapeableCompensationSalarySummary": "$216K - $295K",
+      "compensationTiers": [
+        {
+          "id": "2337f4a4-6e30-464b-ba54-b4092b155d96",
+          "tierSummary": "$216K \u2013 $295K \u2022 Offers Equity",
+          "title": null,
+          "additionalInformation": null,
+          "components": [
+            {
+              "id": "71c67112-4d32-4959-a67e-8811545b30c0",
+              "summary": "Offers Equity",
+              "compensationType": "EquityCashValue",
+              "interval": "1 YEAR",
+              "currencyCode": "USD",
+              "minValue": null,
+              "maxValue": null
+            },
+            {
+              "id": "d3b37092-641d-4aa9-b9ff-b9456a2f15f1",
+              "summary": "$216K \u2013 $295K",
+              "compensationType": "Salary",
+              "interval": "1 YEAR",
+              "currencyCode": "USD",
+              "minValue": 216000,
+              "maxValue": 295000
+            }
+          ]
+        }
+      ],
+      "summaryComponents": [
+        {
+          "compensationType": "EquityCashValue",
+          "interval": "1 YEAR",
+          "currencyCode": "USD",
+          "minValue": null,
+          "maxValue": null
+        },
+        {
+          "compensationType": "Salary",
+          "interval": "1 YEAR",
+          "currencyCode": "USD",
+          "minValue": 216000,
+          "maxValue": 295000
+        }
+      ]
     },
     "status": "ACTIVE",
-    "first_seen": "2026-12-18T23:15:28.591675",
-    "last_seen": "2026-12-18T23:15:28.591675",
+    "first_seen": "2026-12-19T22:41:03.731732",
+    "last_seen": "2026-12-19T22:41:03.731732",
     "days_since_listed": 0
   },
   {
@@ -44773,11 +44567,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T23:15:28.591675",
-    "last_seen": "2026-12-18T23:15:28.591675",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "5bc13791-4083-4ad9-98a3-db868876ddec",
@@ -44850,11 +44640,7 @@
           "maxValue": null
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T23:15:28.591675",
-    "last_seen": "2026-12-18T23:15:28.591675",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a",
@@ -45219,11 +45005,7 @@
           "maxValue": 335000
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T23:15:28.591675",
-    "last_seen": "2026-12-18T23:15:28.591675",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "7f34040e-6963-42bc-be3b-c022e6e205b5",
@@ -45296,11 +45078,7 @@
           "maxValue": 290000
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T23:15:28.591675",
-    "last_seen": "2026-12-18T23:15:28.591675",
-    "days_since_listed": 0
+    }
   },
   {
     "id": "2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
@@ -45373,10 +45151,6 @@
           "maxValue": 260000
         }
       ]
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T23:15:28.591675",
-    "last_seen": "2026-12-18T23:15:28.591675",
-    "days_since_listed": 0
+    }
   }
 ]
